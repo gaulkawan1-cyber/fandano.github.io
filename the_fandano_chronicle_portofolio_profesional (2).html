@@ -1,0 +1,2554 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Fandano Chronicle — Arsip Hukum, Proses Bisnis & Manajemen Sumber Daya Manusia oleh Fandano, S.H., CLTS." />
+  <title>THE FANDANO CHRONICLE — Arsip Karier &amp; Portofolio Profesional</title>
+
+  <!-- Favicon SVG Data URI (100% Kompatibel dengan Subpath GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%238B1E1E'/%3E%3Crect x='5' y='5' width='54' height='54' rx='4' fill='none' stroke='%23F8F5EE' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' font-weight='bold' fill='%23F8F5EE' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E" />
+
+  <!-- Tailwind CSS (HTTPS CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Merriweather, Inter & JetBrains Mono (HTTPS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F8F5EE',
+            paperSoft: '#F2EDE2',
+            paperCard: '#FCFBF7',
+            ink: '#141414',
+            archive: '#4A4741',
+            crimson: '#8B1E1E',
+            crimsonHover: '#6E1515',
+            borderMuted: '#C9C2B3'
+          },
+          fontFamily: {
+            masthead: ['"Playfair Display"', 'Georgia', 'serif'],
+            serif: ['"Merriweather"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F5EE;
+      color: #141414;
+      font-family: 'Inter', sans-serif;
+      background-image: radial-gradient(rgba(20, 20, 20, 0.03) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+
+    .double-rule-top {
+      border-top: 3px solid #141414;
+      position: relative;
+    }
+    .double-rule-top::after {
+      content: '';
+      display: block;
+      border-top: 1px solid #141414;
+      margin-top: 3px;
+    }
+
+    .double-rule-bottom {
+      border-bottom: 3px solid #141414;
+      position: relative;
+    }
+    .double-rule-bottom::before {
+      content: '';
+      display: block;
+      border-bottom: 1px solid #141414;
+      margin-bottom: 3px;
+    }
+
+    .newspaper-card {
+      background-color: #F2EDE2;
+      border: 1px solid #C9C2B3;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .newspaper-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 22px -8px rgba(20, 20, 20, 0.14);
+      border-color: #141414;
+    }
+
+    /* Foto Profil Editorial Kompak 115x140px */
+    .editorial-photo-frame {
+      width: 115px;
+      height: 140px;
+      border: 1px solid #141414;
+      flex-shrink: 0;
+      overflow: hidden;
+      background-color: #F2EDE2;
+    }
+    .editorial-photo-img {
+      width: 115px;
+      height: 140px;
+      object-fit: cover;
+      object-position: top center;
+      filter: grayscale(35%) contrast(1.04);
+      transition: filter 0.35s ease, transform 0.35s ease;
+    }
+    .editorial-photo-frame:hover .editorial-photo-img {
+      filter: grayscale(0%) contrast(1);
+      transform: scale(1.03);
+    }
+
+    .drop-cap::first-letter {
+      float: left;
+      font-family: 'Playfair Display', serif;
+      font-size: 3.1rem;
+      line-height: 0.85;
+      padding-top: 3px;
+      padding-right: 9px;
+      padding-bottom: 2px;
+      font-weight: 800;
+      color: #8B1E1E;
+    }
+
+    .fade-in-up {
+      animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F2EDE2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #8C8577;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #4A4741;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson selection:text-white">
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- TOP UTILITY BAR (METADATA & OWNER LOGIN) -->
+  <div class="bg-ink text-paper text-xs border-b border-neutral-800 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3 font-mono text-[11px]">
+        <span class="inline-flex items-center gap-1.5 font-semibold tracking-wider uppercase text-amber-300">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          EDISI KHUSUS KARIER • SEMARANG, JAWA TENGAH
+        </span>
+        <span class="hidden md:inline text-neutral-500">|</span>
+        <span id="top-date-mono" class="hidden md:inline text-neutral-300"></span>
+      </div>
+
+      <!-- Owner Toolbar -->
+      <div id="owner-toolbar" class="flex items-center flex-wrap gap-2">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NEWSPAPER CONTAINER -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-9">
+
+    <!-- MASTHEAD KORAN -->
+    <header class="mb-7">
+      <!-- Top Metadata Strip -->
+      <div class="flex flex-wrap items-center justify-between text-xs font-mono text-archive border-y border-ink py-2 mb-4 gap-2">
+        <div class="flex items-center gap-2">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-crimson"></i>
+          <span>KOTA SEMARANG, JAWA TENGAH</span>
+        </div>
+        <div id="dynamic-date" class="font-serif italic text-ink font-semibold text-center text-xs sm:text-sm">
+          <!-- Tanggal Dinamis -->
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span id="mode-indicator-badge" class="px-2 py-0.5 bg-paperSoft border border-ink text-ink text-[10px] font-bold uppercase tracking-wider">
+            MODE: PENGUNJUNG
+          </span>
+          <span class="px-2 py-0.5 bg-crimson text-white text-[10px] font-bold tracking-widest uppercase">
+            VOL. XXVI
+          </span>
+        </div>
+      </div>
+
+      <!-- Main Newspaper Title -->
+      <div class="text-center py-2 sm:py-4">
+        <h1 class="font-masthead text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-ink uppercase leading-none">
+          THE FANDANO CHRONICLE
+        </h1>
+        <p class="font-serif italic text-xs sm:text-sm md:text-base text-archive mt-3 max-w-2xl mx-auto">
+          “Arsip Hukum, Proses Bisnis & Manajemen Sumber Daya Manusia”
+        </p>
+      </div>
+
+      <!-- Section Navigation Bar (border-double) -->
+      <nav class="border-y-4 border-double border-ink py-2.5 mt-3">
+        <ul class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs font-bold uppercase tracking-wider">
+          <li><a href="#profil-utama" class="hover:text-crimson transition-colors flex items-center gap-1.5"><i data-lucide="user-check" class="w-3.5 h-3.5"></i> Tajuk Profil & CV</a></li>
+          <li><a href="#arsip-proyek" class="hover:text-crimson transition-colors flex items-center gap-1.5"><i data-lucide="folder-kanban" class="w-3.5 h-3.5"></i> Rubrik Proyek (14)</a></li>
+          <li><a href="#rekam-jejak" class="hover:text-crimson transition-colors flex items-center gap-1.5"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i> Rekam Jejak</a></li>
+          <li><a href="#sertifikat-galeri" class="hover:text-crimson transition-colors flex items-center gap-1.5"><i data-lucide="award" class="w-3.5 h-3.5"></i> Sertifikat & Galeri</a></li>
+        </ul>
+      </nav>
+    <div id="owner-mode-banner" class="hidden mb-7 bg-paperSoft border-2 border-crimson p-4 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-4 fade-in-up">
+      <div class="flex items-start gap-3">
+        <div class="p-2 bg-crimson text-white shrink-0 mt-0.5">
+          <i data-lucide="edit-3" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-ink text-sm sm:text-base">Mode Penyunting Pemilik Aktif (Siap Publikasi GitHub Pages)</h3>
+          <p class="text-xs text-archive mt-0.5 leading-relaxed">
+            Perubahan tersimpan otomatis di browser Anda. Untuk membuat perubahan tampil permanen bagi semua pengunjung di <strong>GitHub Pages</strong>, klik tombol <strong>Ekspor index.html untuk GitHub</strong> lalu unggah file tersebut ke repositori GitHub Anda.
+          </p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <button onclick="exportGitHubReadyHTML()" class="px-3.5 py-2 bg-emerald-800 text-white hover:bg-emerald-900 text-xs font-bold transition flex items-center gap-1.5 shadow-xs">
+          <i data-lucide="file-code-2" class="w-3.5 h-3.5"></i> Ekspor index.html untuk GitHub
+        </button>
+        <button onclick="openProfileEditModal()" class="px-3.5 py-2 bg-ink text-paper hover:bg-neutral-800 text-xs font-bold transition flex items-center gap-1.5">
+          <i data-lucide="pen-square" class="w-3.5 h-3.5"></i> Edit Tulisan Profil & Kontak
+        </button>
+        <button onclick="resetToDefaultData()" class="px-3 py-2 bg-paper border border-ink text-ink hover:bg-neutral-200 text-xs font-bold transition flex items-center gap-1.5">
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Reset Default
+        </button>
+        <button onclick="logoutOwner()" class="px-3.5 py-2 bg-crimson text-white hover:bg-crimsonHover text-xs font-bold transition flex items-center gap-1.5">
+          <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Keluar Mode Edit
+        </button>
+      </div>
+    </div>
+
+    <!-- SECTION 1: HERO EDITORIAL PROFIL + FOTO RINGKAS 115x140px + URL CV + INFORMASI KONTAK -->
+    <section id="profil-utama" class="mb-12 pb-10 border-b-2 border-ink">
+      <!-- Top Editorial Label & Edit Button -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="font-mono text-[11px] font-bold uppercase tracking-widest bg-ink text-paper px-2.5 py-1">
+          TAJUK UTAMA • PROFIL EKSEKUTIF & DOKUMEN CV
+        </span>
+        <button id="btn-inline-edit-profile" onclick="openProfileEditModal()" class="hidden px-3.5 py-1.5 bg-crimson text-white hover:bg-crimsonHover text-xs font-bold transition flex items-center gap-1.5">
+          <i data-lucide="edit" class="w-3.5 h-3.5"></i> Edit Tulisan Profil & Kontak
+        </button>
+      </div>
+
+      <!-- Compact Editorial Profile Layout: Photo 115x140px beside Main Text Column -->
+      <div class="bg-paperCard border border-ink p-5 sm:p-7 mb-6">
+        <div class="flex flex-col sm:flex-row items-start gap-5 sm:gap-6">
+
+          <!-- LEFT: Compact Portrait Photo Frame (115px x 140px) -->
+          <div class="flex flex-col items-center shrink-0">
+            <div class="editorial-photo-frame relative group">
+              <img
+                id="profile-photo"
+                src=""
+                alt="Foto Profil Fandano, S.H., CLTS"
+                class="editorial-photo-img"
+              />
+            </div>
+            <span class="font-mono text-[10px] font-bold tracking-widest uppercase text-archive mt-1.5">
+              ARSIP FOTO
+            </span>
+            <input type="file" id="profile-photo-input" accept="image/jpeg,image/png,image/webp" class="hidden" onchange="handleProfilePhotoUpload(event)" />
+            <button
+              id="btn-change-photo-small"
+              onclick="document.getElementById('profile-photo-input').click()"
+              class="hidden mt-1.5 px-2.5 py-1 bg-crimson hover:bg-crimsonHover text-white font-mono text-[10px] font-bold uppercase tracking-wider transition flex items-center gap-1"
+            >
+              <i data-lucide="camera" class="w-3 h-3"></i> Ganti Foto
+            </button>
+          </div>
+
+          <!-- RIGHT: Main Editorial Column (Name, Headline, Summary, Active CV URL Box) -->
+          <div class="flex-1 min-w-0">
+            <h2 id="profile-name" class="font-masthead text-2xl sm:text-4xl md:text-[42px] font-extrabold text-ink leading-tight">
+              Fandano, S.H., CLTS
+            </h2>
+
+            <p id="profile-role" class="font-serif italic text-sm sm:text-lg text-crimson font-bold mt-1 pb-3 border-b border-borderMuted">
+              Sarjana Hukum • Talent Acquisition, Business Process & Legal Compliance
+            </p>
+
+            <!-- Editorial Summary -->
+            <p id="profile-summary" class="drop-cap text-xs sm:text-sm md:text-[15px] text-ink/90 leading-relaxed text-justify mt-3.5">
+              <!-- Ringkasan Profil -->
+            </p>
+
+            <!-- 1. URL CV AKTIF DI BAGIAN TULISAN PROFIL -->
+            <div class="mt-5 bg-paperSoft border border-ink p-3.5 sm:p-4">
+              <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                <div class="min-w-0 flex-1">
+                  <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-crimson flex items-center gap-1.5 mb-1">
+                    <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                    CURRICULUM VITAE RESMI (TAUTAN DIGITAL)
+                  </span>
+                  <a
+                    id="profile-cv-link"
+                    href="https://drive.google.com/file/d/1lVBtEOX8pm3jX946Y2f5WHcovlcTFQpH/view?usp=drivesdk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-mono text-xs text-ink hover:text-crimson underline break-all block"
+                  >
+                    https://drive.google.com/file/d/1lVBtEOX8pm3jX946Y2f5WHcovlcTFQpH/view?usp=drivesdk
+                  </a>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                  <a
+                    id="profile-cv-open-btn"
+                    href="https://drive.google.com/file/d/1lVBtEOX8pm3jX946Y2f5WHcovlcTFQpH/view?usp=drivesdk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-3.5 py-2 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold transition flex items-center gap-1.5"
+                  >
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Buka / Unduh CV (PDF)
+                  </a>
+                  <button
+                    type="button"
+                    onclick="copyCvUrl()"
+                    class="px-3 py-2 bg-ink hover:bg-neutral-800 text-paper text-xs font-bold transition flex items-center gap-1.5"
+                  >
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Salin Link CV
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Core Pillars Strip -->
+            <div class="mt-4 pt-3 border-t border-borderMuted flex flex-wrap items-center gap-2">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-archive mr-1">KOMPETENSI INTI:</span>
+              <span class="px-2.5 py-1 bg-paperSoft border border-borderMuted text-ink text-[11px] font-semibold">S1 Ilmu Hukum UIN Walisongo (IPK 3,70)</span>
+              <span class="px-2.5 py-1 bg-paperSoft border border-borderMuted text-ink text-[11px] font-semibold">CLTS Certified</span>
+              <span class="px-2.5 py-1 bg-paperSoft border border-borderMuted text-ink text-[11px] font-semibold">Talent Acquisition & ATS</span>
+              <span class="px-2.5 py-1 bg-paperSoft border border-borderMuted text-ink text-[11px] font-semibold">SOP & BPMN 2.0</span>
+              <span class="px-2.5 py-1 bg-paperSoft border border-borderMuted text-ink text-[11px] font-semibold">Legal Drafting & Kepatuhan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. BILAH INFORMASI KONTAK (MENCANTUMKAN LOKASI, TELEPON/WA, EMAIL, LINKEDIN & URL CV) -->
+      <div class="bg-paperSoft border-2 border-ink p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ink pb-2.5 mb-4">
+          <div class="flex items-center gap-2">
+            <i data-lucide="contact" class="w-4 h-4 text-crimson"></i>
+            <h3 class="font-masthead font-bold text-base sm:text-lg uppercase tracking-wide text-ink">
+              Informasi Kontak & Direktori Redaksi
+            </h3>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btn-contact-edit-profile" onclick="openProfileEditModal()" class="hidden px-2.5 py-1 bg-crimson text-white hover:bg-crimsonHover text-[11px] font-bold transition flex items-center gap-1">
+              <i data-lucide="edit-2" class="w-3 h-3"></i> Edit Kontak & URL CV
+            </button>
+            <button onclick="copyContactInfo()" class="px-2.5 py-1 bg-ink hover:bg-neutral-800 text-paper text-[11px] font-bold transition flex items-center gap-1">
+              <i data-lucide="copy" class="w-3 h-3"></i> Salin Semua Kontak
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 text-xs">
+          <!-- Lokasi -->
+          <div class="bg-paperCard border border-borderMuted p-3 flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-crimson shrink-0 mt-0.5"></i>
+            <div class="min-w-0">
+              <span class="font-mono text-[10px] font-bold uppercase text-archive block">Lokasi</span>
+              <span id="contact-location" class="font-semibold text-ink block mt-0.5">Kota Semarang</span>
+            </div>
+          </div>
+
+          <!-- Telepon / WA -->
+          <div class="bg-paperCard border border-borderMuted p-3 flex items-start gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-crimson shrink-0 mt-0.5"></i>
+            <div class="min-w-0">
+              <span class="font-mono text-[10px] font-bold uppercase text-archive block">Telepon / WA</span>
+              <a id="contact-phone" href="https://wa.me/6283110713525" target="_blank" rel="noopener noreferrer" class="font-semibold text-ink hover:text-crimson block mt-0.5">
+                083110713525
+              </a>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="bg-paperCard border border-borderMuted p-3 flex items-start gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-crimson shrink-0 mt-0.5"></i>
+            <div class="min-w-0">
+              <span class="font-mono text-[10px] font-bold uppercase text-archive block">Email</span>
+              <a id="contact-email" href="mailto:fandano010@gmail.com" class="font-semibold text-ink hover:text-crimson break-all block mt-0.5">
+                fandano010@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- LinkedIn -->
+          <div class="bg-paperCard border border-borderMuted p-3 flex items-start gap-2.5">
+            <i data-lucide="linkedin" class="w-4 h-4 text-crimson shrink-0 mt-0.5"></i>
+            <div class="min-w-0">
+              <span class="font-mono text-[10px] font-bold uppercase text-archive block">LinkedIn</span>
+              <a id="contact-linkedin" href="https://linkedin.com/in/fandano" target="_blank" rel="noopener noreferrer" class="font-semibold text-ink hover:text-crimson break-all block mt-0.5">
+                linkedin.com/in/fandano
+              </a>
+            </div>
+          </div>
+
+          <!-- URL CV di Informasi Kontak -->
+          <div class="bg-paperCard border border-ink p-3 flex items-start gap-2.5">
+            <i data-lucide="file-badge" class="w-4 h-4 text-crimson shrink-0 mt-0.5"></i>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-mono text-[10px] font-bold uppercase text-crimson block">URL CV (PDF)</span>
+                <button type="button" onclick="copyCvUrl()" class="text-[10px] font-mono font-bold text-ink hover:text-crimson underline" title="Salin URL CV">
+                  Salin
+                </button>
+              </div>
+              <a
+                id="contact-cv-link"
+                href="https://drive.google.com/file/d/1lVBtEOX8pm3jX946Y2f5WHcovlcTFQpH/view?usp=drivesdk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-mono text-[11px] font-semibold text-ink hover:text-crimson underline truncate block mt-0.5"
+                title="Buka URL CV di tab baru"
+              >
+                https://drive.google.com/file/d/1lVBtEOX8pm3jX946Y2f5WHcovlcTFQpH/view?usp=drivesdk
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: RUBRIK PROYEK & DOKUMEN KERJA (14 PROYEK) -->
+    <section id="arsip-proyek" class="mb-14 pb-12 border-b-2 border-ink">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-[0.18em] text-crimson block mb-1">
+            DOKUMENTASI KARYA & STANDAR OPERASIONAL
+          </span>
+          <h2 class="font-masthead text-2xl sm:text-4xl font-extrabold text-ink">
+            Rubrik Proyek & Portofolio Teknis
+          </h2>
+          <p class="text-xs sm:text-sm text-archive mt-1">
+            Kumpulan instrumen rekrutmen, pemetaan proses bisnis (SOP), dan draf legal siap unduh dalam format dokumen asli.
+          </p>
+        </div>
+
+        <!-- Owner Add Project Button -->
+        <button id="btn-add-project" onclick="openProjectModal()" class="hidden px-4 py-2.5 bg-crimson hover:bg-crimsonHover text-white text-xs sm:text-sm font-bold transition flex items-center gap-2 self-start md:self-auto">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah Proyek
+        </button>
+      </div>
+
+      <!-- Category Filter Tabs & Search -->
+      <div class="bg-paperSoft p-3 sm:p-4 border border-borderMuted mb-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+        <div id="project-filter-tabs" class="flex flex-wrap items-center gap-2">
+          <button onclick="setProjectFilter('ALL')" data-filter="ALL" class="filter-btn active px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition bg-ink text-paper">
+            Semua (<span id="count-all">14</span>)
+          </button>
+          <button onclick="setProjectFilter('HR & Recruitment')" data-filter="HR & Recruitment" class="filter-btn px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition bg-paperCard text-ink border border-borderMuted hover:border-ink">
+            HR & Recruitment (<span id="count-hr">5</span>)
+          </button>
+          <button onclick="setProjectFilter('Business Process & SOP')" data-filter="Business Process & SOP" class="filter-btn px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition bg-paperCard text-ink border border-borderMuted hover:border-ink">
+            Business Process & SOP (<span id="count-bp">5</span>)
+          </button>
+          <button onclick="setProjectFilter('Legal & Compliance')" data-filter="Legal & Compliance" class="filter-btn px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition bg-paperCard text-ink border border-borderMuted hover:border-ink">
+            Legal & Compliance (<span id="count-legal">4</span>)
+          </button>
+        </div>
+
+        <div class="relative w-full lg:w-72">
+          <i data-lucide="search" class="w-4 h-4 text-archive absolute left-3 top-1/2 -translate-y-1/2"></i>
+          <input
+            type="text"
+            id="project-search"
+            oninput="renderProjects()"
+            placeholder="Cari judul atau kata kunci proyek..."
+            class="w-full pl-9 pr-3 py-2 bg-paperCard border border-borderMuted text-xs sm:text-sm focus:outline-none focus:border-ink"
+          />
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- SECTION 3: REKAM JEJAK PENGALAMAN KERJA, MAGANG & ORGANISASI -->
+    <section id="rekam-jejak" class="mb-14 pb-12 border-b-2 border-ink">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-[0.18em] text-crimson block mb-1">
+            KRONOLOGI KARIER, MAGANG & PENGABDIAN
+          </span>
+          <h2 class="font-masthead text-2xl sm:text-4xl font-extrabold text-ink">
+            Rekam Jejak Pengalaman & Instansi
+          </h2>
+          <p class="text-xs sm:text-sm text-archive mt-1">
+            Pengalaman operasional korporat, legal drafting pemerintahan, administrasi peradilan, dan pemberdayaan UMKM.
+          </p>
+        </div>
+
+        <button id="btn-add-experience" onclick="openExperienceModal()" class="hidden px-4 py-2.5 bg-crimson hover:bg-crimsonHover text-white text-xs sm:text-sm font-bold transition flex items-center gap-2 self-start md:self-auto">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah Pengalaman
+        </button>
+      </div>
+
+      <!-- Newspaper Column Timeline -->
+      <div id="experience-list" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- SECTION 4: SERTIFIKAT & GALERI KEGIATAN -->
+    <section id="sertifikat-galeri" class="mb-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-[0.18em] text-crimson block mb-1">
+            LEMBAR PENGAKUAN & DOKUMENTASI VISUAL
+          </span>
+          <h2 class="font-masthead text-2xl sm:text-4xl font-extrabold text-ink">
+            Sertifikat Kompetensi & Galeri Kegiatan
+          </h2>
+          <p class="text-xs sm:text-sm text-archive mt-1">
+            Sertifikasi keahlian teknis (CLTS, Microsoft Excel, Mekari Talenta HR) serta dokumentasi magang di 5 instansi & pendampingan UMKM.
+          </p>
+        </div>
+
+        <button id="btn-add-gallery" onclick="openGalleryModal()" class="hidden px-4 py-2.5 bg-crimson hover:bg-crimsonHover text-white text-xs sm:text-sm font-bold transition flex items-center gap-2 self-start md:self-auto">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i> + Tambah Item
+        </button>
+      </div>
+
+      <!-- Filter Tabs for Gallery -->
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <button onclick="setGalleryFilter('ALL')" data-gfilter="ALL" class="gfilter-btn active px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider bg-ink text-paper transition">
+          Semua (<span id="gcount-all">12</span>)
+        </button>
+        <button onclick="setGalleryFilter('Sertifikat')" data-gfilter="Sertifikat" class="gfilter-btn px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider bg-paperCard text-ink border border-borderMuted hover:border-ink transition">
+          Sertifikat (<span id="gcount-cert">7</span>)
+        </button>
+        <button onclick="setGalleryFilter('Galeri Kegiatan')" data-gfilter="Galeri Kegiatan" class="gfilter-btn px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider bg-paperCard text-ink border border-borderMuted hover:border-ink transition">
+          Galeri Kegiatan (<span id="gcount-photo">5</span>)
+        </button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- NEWSPAPER COLOPHON FOOTER -->
+    <footer class="border-t-4 border-double border-ink pt-6 pb-8 mt-12 text-center sm:text-left">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-archive">
+        <div>
+          <p class="font-masthead font-bold text-ink text-base uppercase">THE FANDANO CHRONICLE</p>
+          <p class="mt-0.5">Diterbitkan secara digital dari Kota Semarang, Jawa Tengah • Hak Cipta © <span id="footer-year"></span> Fandano, S.H., CLTS.</p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 font-mono text-[11px]">
+          <a href="#profil-utama" class="hover:text-ink font-semibold">Kembali ke Atas ↑</a>
+          <span>•</span>
+          <button onclick="openLoginModal()" class="hover:text-crimson font-semibold">Login Pemilik</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODALS SECTION                                                        -->
+  <!-- ===================================================================== -->
+
+  <!-- 1. MODAL LOGIN PEMILIK -->
+  <div id="modal-login" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-paper border-2 border-ink max-w-md w-full p-6 shadow-2xl fade-in-up">
+      <div class="flex items-center justify-between border-b border-borderMuted pb-3 mb-4">
+        <div class="flex items-center gap-2">
+          <i data-lucide="key-round" class="w-5 h-5 text-crimson"></i>
+          <h3 class="font-masthead font-bold text-xl text-ink">Akses Redaksi Pemilik</h3>
+        </div>
+        <button onclick="closeModal('modal-login')" class="p-1 text-archive hover:text-ink">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <p class="text-xs sm:text-sm text-archive mb-4 leading-relaxed">
+        Masukkan kredensial resmi pemilik untuk mengelola profil, URL CV, proyek, pengalaman kerja, serta arsip sertifikat &amp; galeri.
+      </p>
+
+      <form onsubmit="handleOwnerLogin(event)" class="space-y-4">
+        <div>
+          <label for="owner-id-input" class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1.5">ID Pemilik</label>
+          <input
+            type="text"
+            id="owner-id-input"
+            autocomplete="username"
+            placeholder="Masukkan ID Pemilik..."
+            class="w-full px-3.5 py-2.5 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="owner-password-input" class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Kata Sandi (PW)</label>
+          <div class="relative">
+            <input
+              type="password"
+              id="owner-password-input"
+              autocomplete="current-password"
+              placeholder="Masukkan kata sandi..."
+              class="w-full pl-3.5 pr-10 py-2.5 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson"
+              required
+            />
+            <button
+              type="button"
+              onclick="togglePasswordVisibility()"
+              aria-label="Tampilkan atau sembunyikan kata sandi"
+              class="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-archive hover:text-ink transition"
+            >
+              <svg id="eye-icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <svg id="eye-icon-closed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 hidden">
+                <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/>
+                <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/>
+                <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/>
+                <line x1="2" x2="22" y1="2" y2="22"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <p id="login-error-msg" class="hidden text-xs font-semibold text-crimson bg-red-50 border border-crimson/40 px-3 py-2">
+          ID Pemilik atau Kata Sandi salah.
+        </p>
+
+        <div class="pt-2">
+          <button type="submit" class="w-full py-2.5 px-4 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold uppercase tracking-wider transition flex items-center justify-center gap-2">
+            <i data-lucide="shield-check" class="w-4 h-4"></i> Masuk Mode Pemilik
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. MODAL EDIT TULISAN PROFIL, URL CV & INFORMASI KONTAK -->
+  <div id="modal-profile" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-paper border-2 border-ink max-w-2xl w-full p-6 shadow-2xl my-8 fade-in-up">
+      <div class="flex items-center justify-between border-b-2 border-ink pb-3 mb-5">
+        <div class="flex items-center gap-2">
+          <i data-lucide="user-cog" class="w-5 h-5 text-crimson"></i>
+          <h3 class="font-masthead font-bold text-xl text-ink">Edit Tulisan Profil, URL CV & Informasi Kontak</h3>
+        </div>
+        <button onclick="closeModal('modal-profile')" class="p-1 text-archive hover:text-ink">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="saveProfileEdit(event)" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Nama Lengkap & Gelar</label>
+            <input type="text" id="edit-profile-name" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+          </div>
+          <div>
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Jabatan / Headline</label>
+            <input type="text" id="edit-profile-role" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Ringkasan Profil</label>
+          <textarea id="edit-profile-summary" rows="4" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm leading-relaxed focus:outline-none focus:border-crimson"></textarea>
+        </div>
+
+        <!-- URL CV Input -->
+        <div class="bg-paperSoft border border-crimson p-3.5">
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-crimson mb-1">
+            URL CV Resmi (Tampil di Tulisan Profil & Informasi Kontak)
+          </label>
+          <input
+            type="url"
+            id="edit-profile-cv-url"
+            required
+            placeholder="https://drive.google.com/file/d/..."
+            class="w-full px-3 py-2 bg-paperCard border border-ink font-mono text-xs focus:outline-none focus:border-crimson"
+          />
+          <p class="text-[11px] text-archive mt-1">
+            Mengubah tautan ini akan otomatis memperbarui tombol & link URL CV di bagian Tulisan Profil maupun di bilah Informasi Kontak.
+          </p>
+        </div>
+
+        <!-- Upload Foto Profil di Modal -->
+        <div class="bg-paperSoft border border-borderMuted p-3.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>
+            <span class="block font-mono text-xs font-bold uppercase text-ink">Foto Profil Editorial (115×140px)</span>
+            <span class="text-[11px] text-archive">Format JPG, PNG, atau WebP</span>
+          </div>
+          <label class="cursor-pointer px-3 py-1.5 bg-ink hover:bg-neutral-800 text-paper text-xs font-bold transition flex items-center gap-1.5">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i> Pilih Foto Baru
+            <input type="file" accept="image/jpeg,image/png,image/webp" class="hidden" onchange="handleProfilePhotoUpload(event)" />
+          </label>
+        </div>
+
+        <div class="border-t border-borderMuted pt-4">
+          <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-crimson mb-3">Informasi Kontak</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-ink mb-1">Lokasi</label>
+              <input type="text" id="edit-contact-location" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-ink mb-1">Telepon / WhatsApp</label>
+              <input type="text" id="edit-contact-phone" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-ink mb-1">Email</label>
+              <input type="email" id="edit-contact-email" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-ink mb-1">URL / Username LinkedIn</label>
+              <input type="text" id="edit-contact-linkedin" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-end gap-2 pt-4 border-t border-borderMuted">
+          <button type="button" onclick="closeModal('modal-profile')" class="px-4 py-2 bg-paperSoft hover:bg-neutral-300 text-ink text-xs font-bold transition">
+            Batal
+          </button>
+          <button type="submit" class="px-5 py-2 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i data-lucide="save" class="w-4 h-4"></i> Simpan Perubahan Profil
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. MODAL TAMBAH / EDIT PROYEK -->
+  <div id="modal-project" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-paper border-2 border-ink max-w-2xl w-full p-6 shadow-2xl my-8 fade-in-up">
+      <div class="flex items-center justify-between border-b-2 border-ink pb-3 mb-5">
+        <div class="flex items-center gap-2">
+          <i data-lucide="file-plus-2" class="w-5 h-5 text-crimson"></i>
+          <h3 id="modal-project-title" class="font-masthead font-bold text-xl text-ink">Tambah Proyek Baru</h3>
+        </div>
+        <button onclick="closeModal('modal-project')" class="p-1 text-archive hover:text-ink">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="saveProjectForm(event)" class="space-y-4">
+        <input type="hidden" id="project-edit-id" />
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Judul Proyek</label>
+          <input type="text" id="project-title-input" required placeholder="Contoh: SOP Rekrutmen & Seleksi Karyawan Baru End-to-End" class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Kategori Rubrik</label>
+          <select id="project-category-input" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson">
+            <option value="HR & Recruitment">HR & Recruitment</option>
+            <option value="Business Process & SOP">Business Process & SOP</option>
+            <option value="Legal & Compliance">Legal & Compliance</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Deskripsi Lengkap & Ringkasan Capaian</label>
+          <textarea id="project-desc-input" rows="4" required placeholder="Jelaskan tujuan, metodologi, ringkasan capaian, dan hasil dokumen proyek..." class="w-full px-3 py-2 bg-paperCard border border-ink text-sm leading-relaxed focus:outline-none focus:border-crimson"></textarea>
+        </div>
+
+        <!-- Upload / Ganti File Lampiran (.docx, .xlsx, .pdf) -->
+        <div class="bg-paperSoft p-4 border border-borderMuted">
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">
+            Unggah / Ganti File Lampiran (.docx, .xlsx, .pdf)
+          </label>
+          <p id="current-project-file-info" class="text-xs text-archive mb-2">
+            Format didukung: .docx, .xlsx, .pdf
+          </p>
+          <input
+            type="file"
+            id="project-file-input"
+            accept=".docx,.xlsx,.pdf,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+            onchange="handleProjectFileSelect(event)"
+            class="block w-full text-xs text-ink file:mr-3 file:py-2 file:px-3.5 file:border-0 file:text-xs file:font-bold file:bg-ink file:text-paper hover:file:bg-neutral-800 cursor-pointer"
+          />
+        </div>
+
+        <div class="flex justify-end gap-2 pt-4 border-t border-borderMuted">
+          <button type="button" onclick="closeModal('modal-project')" class="px-4 py-2 bg-paperSoft hover:bg-neutral-300 text-ink text-xs font-bold transition">
+            Batal
+          </button>
+          <button type="submit" class="px-5 py-2 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i data-lucide="check-circle" class="w-4 h-4"></i> Simpan Proyek
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 4. MODAL DETAIL PROYEK -->
+  <div id="modal-project-detail" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-paper border-2 border-ink max-w-2xl w-full p-6 shadow-2xl my-8 fade-in-up">
+      <div class="flex items-start justify-between gap-4 border-b-2 border-ink pb-3 mb-4">
+        <div>
+          <span id="detail-project-category" class="inline-block px-2.5 py-0.5 bg-crimson text-white font-mono text-[10px] font-bold uppercase tracking-widest mb-1.5">
+            KATEGORI
+          </span>
+          <h3 id="detail-project-title" class="font-masthead font-bold text-xl sm:text-2xl text-ink leading-snug">
+            Judul Proyek
+          </h3>
+        </div>
+        <button onclick="closeModal('modal-project-detail')" class="p-1.5 text-archive hover:text-ink shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="prose max-w-none text-sm sm:text-base text-ink/90 leading-relaxed mb-6">
+        <p id="detail-project-desc"></p>
+      </div>
+
+      <div class="bg-paperSoft border border-ink p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <div id="detail-file-badge" class="w-11 h-11 bg-ink text-paper flex items-center justify-center font-mono font-bold text-xs uppercase shrink-0">
+            PDF
+          </div>
+          <div class="min-w-0">
+            <span class="block font-mono text-[10px] font-bold uppercase tracking-wider text-archive">Lampiran Dokumen Resmi</span>
+            <p id="detail-file-name" class="text-xs sm:text-sm font-bold text-ink truncate">dokumen.pdf</p>
+            <span id="detail-file-size" class="text-[11px] text-archive">Siap diunduh</span>
+          </div>
+        </div>
+
+        <button id="detail-download-btn" class="w-full sm:w-auto px-4 py-2.5 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold transition flex items-center justify-center gap-2 shrink-0">
+          <i data-lucide="download" class="w-4 h-4"></i> Unduh File Asli
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. MODAL TAMBAH / EDIT PENGALAMAN -->
+  <div id="modal-experience" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-paper border-2 border-ink max-w-xl w-full p-6 shadow-2xl my-8 fade-in-up">
+      <div class="flex items-center justify-between border-b-2 border-ink pb-3 mb-5">
+        <div class="flex items-center gap-2">
+          <i data-lucide="briefcase" class="w-5 h-5 text-crimson"></i>
+          <h3 id="modal-exp-title" class="font-masthead font-bold text-xl text-ink">Tambah Pengalaman</h3>
+        </div>
+        <button onclick="closeModal('modal-experience')" class="p-1 text-archive hover:text-ink">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="saveExperienceForm(event)" class="space-y-4">
+        <input type="hidden" id="exp-edit-id" />
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Posisi / Jabatan</label>
+          <input type="text" id="exp-position-input" required placeholder="Contoh: Tele Collection Officer" class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Instansi / Perusahaan</label>
+            <input type="text" id="exp-org-input" required placeholder="Contoh: SIM Group (PT Swakarya Insan Mandiri)" class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+          </div>
+          <div>
+            <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Jenis Pengalaman</label>
+            <select id="exp-type-input" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson">
+              <option value="Kerja">Kerja</option>
+              <option value="Magang">Magang</option>
+              <option value="Organisasi">Organisasi</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Periode Waktu</label>
+          <input type="text" id="exp-period-input" required placeholder="Contoh: Maret 2026 – Sekarang" class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Deskripsi Tugas & Pencapaian</label>
+          <textarea id="exp-desc-input" rows="4" required placeholder="Uraikan tanggung jawab utama dan pencapaian..." class="w-full px-3 py-2 bg-paperCard border border-ink text-sm leading-relaxed focus:outline-none focus:border-crimson"></textarea>
+        </div>
+
+        <div class="flex justify-end gap-2 pt-4 border-t border-borderMuted">
+          <button type="button" onclick="closeModal('modal-experience')" class="px-4 py-2 bg-paperSoft hover:bg-neutral-300 text-ink text-xs font-bold transition">
+            Batal
+          </button>
+          <button type="submit" class="px-5 py-2 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i data-lucide="save" class="w-4 h-4"></i> Simpan Pengalaman
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6. MODAL TAMBAH / EDIT SERTIFIKAT & GALERI -->
+  <div id="modal-gallery" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-paper border-2 border-ink max-w-xl w-full p-6 shadow-2xl my-8 fade-in-up">
+      <div class="flex items-center justify-between border-b-2 border-ink pb-3 mb-5">
+        <div class="flex items-center gap-2">
+          <i data-lucide="award" class="w-5 h-5 text-crimson"></i>
+          <h3 id="modal-gallery-title" class="font-masthead font-bold text-xl text-ink">Tambah Item Sertifikat / Galeri</h3>
+        </div>
+        <button onclick="closeModal('modal-gallery')" class="p-1 text-archive hover:text-ink">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="saveGalleryForm(event)" class="space-y-4">
+        <input type="hidden" id="gallery-edit-id" />
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Judul Sertifikat atau Foto Kegiatan</label>
+          <input type="text" id="gallery-title-input" required placeholder="Contoh: Certified Legal & Technical Specialist (CLTS)" class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson" />
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Kategori</label>
+          <select id="gallery-category-input" required class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson">
+            <option value="Sertifikat">Sertifikat</option>
+            <option value="Galeri Kegiatan">Galeri Kegiatan</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">Keterangan (Penerbit / Tahun / Lokasi)</label>
+          <textarea id="gallery-desc-input" rows="3" required placeholder="Contoh: Sertifikasi kompetensi keahlian hukum & kepatuhan regulasi..." class="w-full px-3 py-2 bg-paperCard border border-ink text-sm focus:outline-none focus:border-crimson"></textarea>
+        </div>
+
+        <div class="bg-paperSoft p-4 border border-borderMuted">
+          <label class="block font-mono text-xs font-bold uppercase tracking-wider text-ink mb-1">
+            Unggah / Ganti Gambar (JPG/PNG) atau PDF Scan
+          </label>
+          <p id="current-gallery-file-info" class="text-xs text-archive mb-2">
+            Pilih file gambar atau hasil pindai PDF sertifikat.
+          </p>
+          <input
+            type="file"
+            id="gallery-file-input"
+            accept="image/*,.pdf,application/pdf"
+            onchange="handleGalleryFileSelect(event)"
+            class="block w-full text-xs text-ink file:mr-3 file:py-2 file:px-3.5 file:border-0 file:text-xs file:font-bold file:bg-ink file:text-paper hover:file:bg-neutral-800 cursor-pointer"
+          />
+        </div>
+
+        <div class="flex justify-end gap-2 pt-4 border-t border-borderMuted">
+          <button type="button" onclick="closeModal('modal-gallery')" class="px-4 py-2 bg-paperSoft hover:bg-neutral-300 text-ink text-xs font-bold transition">
+            Batal
+          </button>
+          <button type="submit" class="px-5 py-2 bg-crimson hover:bg-crimsonHover text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i data-lucide="save" class="w-4 h-4"></i> Simpan Item
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 7. MODAL LIGHTBOX PRATINJAU SERTIFIKAT & GALERI -->
+  <div id="modal-lightbox" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-paper border-2 border-ink max-w-3xl w-full p-5 sm:p-6 shadow-2xl my-8 fade-in-up">
+      <div class="flex items-start justify-between gap-4 border-b border-borderMuted pb-3 mb-4">
+        <div>
+          <span id="lightbox-category" class="inline-block px-2 py-0.5 bg-crimson text-white font-mono text-[10px] font-bold uppercase tracking-widest mb-1">
+            SERTIFIKAT
+          </span>
+          <h3 id="lightbox-title" class="font-masthead font-bold text-lg sm:text-2xl text-ink">
+            Judul Item
+          </h3>
+        </div>
+        <button onclick="closeModal('modal-lightbox')" class="p-1.5 text-archive hover:text-ink">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="lightbox-media-container" class="bg-paperSoft border border-ink overflow-hidden flex items-center justify-center min-h-[260px] max-h-[65vh] mb-4">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <p id="lightbox-desc" class="text-xs sm:text-sm text-archive flex-1"></p>
+        <button id="lightbox-download-btn" class="px-4 py-2 bg-ink hover:bg-neutral-800 text-paper text-xs font-bold transition flex items-center justify-center gap-1.5 shrink-0">
+          <i data-lucide="download" class="w-4 h-4"></i> Unduh Lampiran
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT APPLICATION LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    const STORAGE_KEY = 'fandano_chronicle_portfolio_v3';
+    const OWNER_AUTH_KEY = 'fandano_chronicle_owner_logged_in';
+    const OWNER_ID = 'fandano010';
+    const OWNER_PW = 'dano12321';
+    const DEFAULT_CV_URL = 'https://drive.google.com/file/d/1lVBtEOX8pm3jX946Y2f5WHcovlcTFQpH/view?usp=drivesdk';
+
+    function createEditorialIllustrationSVG(title, subtitle, accentColor = '#8B1E1E', badge = 'ARSIP RESMI') {
+      const safeTitle = title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const safeSub = subtitle.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560">
+          <rect width="800" height="560" fill="#F8F5EE"/>
+          <rect x="24" y="24" width="752" height="512" fill="#FCFBF7" stroke="#141414" stroke-width="3"/>
+          <rect x="34" y="34" width="732" height="492" fill="none" stroke="#141414" stroke-width="1"/>
+          <rect x="34" y="34" width="732" height="64" fill="${accentColor}"/>
+          <text x="400" y="73" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="4">${badge}</text>
+          <line x1="80" y1="140" x2="720" y2="140" stroke="#C9C2B3" stroke-width="2"/>
+          <circle cx="400" cy="215" r="44" fill="none" stroke="${accentColor}" stroke-width="3"/>
+          <text x="400" y="223" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="${accentColor}" text-anchor="middle">FS.H</text>
+          <text x="400" y="310" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#141414" text-anchor="middle">${safeTitle}</text>
+          <text x="400" y="352" font-family="Arial, sans-serif" font-size="16" fill="#4A4741" text-anchor="middle">${safeSub}</text>
+          <line x1="160" y1="415" x2="640" y2="415" stroke="#141414" stroke-width="1.5"/>
+          <text x="240" y="455" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#4A4741" text-anchor="middle">Terverifikasi Digital</text>
+          <text x="560" y="455" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#141414" text-anchor="middle">Fandano, S.H., CLTS</text>
+        </svg>
+      `;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.trim());
+    }
+
+    // Potret SVG Kompak Proporsional untuk bingkai 115x140px
+    function createCompactPortraitSVG() {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="230" height="280" viewBox="0 0 230 280">
+          <defs>
+            <linearGradient id="portraitBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#EAE4D7"/>
+              <stop offset="100%" stop-color="#D4CDBD"/>
+            </linearGradient>
+          </defs>
+          <rect width="230" height="280" fill="url(#portraitBg)"/>
+          <!-- Jas & Dasi -->
+          <path d="M35 280 C42 205, 75 185, 115 185 C155 185, 188 205, 195 280 Z" fill="#1A1A1A"/>
+          <polygon points="115,187 95,230 115,258 135,230" fill="#F8F5EE"/>
+          <polygon points="115,194 108,238 115,255 122,238" fill="#8B1E1E"/>
+          <!-- Leher & Wajah -->
+          <rect x="102" y="150" width="26" height="40" rx="10" fill="#CFA282"/>
+          <ellipse cx="115" cy="115" rx="36" ry="44" fill="#D8AC8C"/>
+          <!-- Rambut -->
+          <path d="M79 110 C78 68, 152 68, 151 110 C149 88, 134 80, 115 80 C96 80, 81 88, 79 110 Z" fill="#161616"/>
+          <!-- Kacamata Editorial -->
+          <rect x="91" y="108" width="19" height="12" rx="3" fill="none" stroke="#141414" stroke-width="2"/>
+          <rect x="120" y="108" width="19" height="12" rx="3" fill="none" stroke="#141414" stroke-width="2"/>
+          <line x1="110" y1="114" x2="120" y2="114" stroke="#141414" stroke-width="2"/>
+        </svg>
+      `;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.trim());
+    }
+
+    // =========================================================================
+    // INITIAL PRE-LOADED DATA (DAPAT DIEKSPOR PERMANEN UNTUK GITHUB PAGES)
+    // =========================================================================
+    /* FANDANO_EMBEDDED_DATA_START */
+    const INITIAL_DATA = {
+      profile: {
+        name: 'Fandano, S.H., CLTS',
+        role: 'Legal, HR & Business Process Specialist | S1 Ilmu Hukum UIN Walisongo Semarang (IPK 3,70)',
+        summary: 'Lulusan S1 Ilmu Hukum UIN Walisongo Semarang (IPK 3,70) dengan rekam jejak teruji dalam pemeriksaan kelengkapan berkas administratif dan legal drafting di 5 instansi pemerintah serta peradilan (termasuk penyuntingan draf peraturan daerah), ditambah pengalaman operasional korporat dalam penanganan komunikasi dan pencatatan data pelanggan harian. Berfokus pada pengelolaan rekrutmen end-to-end (Talent Acquisition), standardisasi alur kerja (Business Process & SOP), serta kepatuhan hukum ketenagakerjaan (Legal & Compliance).',
+        cvUrl: DEFAULT_CV_URL,
+        location: 'Semarang, Jawa Tengah',
+        phone: '083110713525',
+        email: 'fandano010@gmail.com',
+        linkedin: 'linkedin.com/in/fandano',
+        photoUrl: createCompactPortraitSVG()
+      },
+      projects: [
+        // 1. HR & Recruitment (5 Proyek)
+        {
+          id: 'proj-hr-1',
+          title: 'End-to-End Recruitment Pipeline & ATS Candidate Tracker',
+          category: 'HR & Recruitment',
+          description: 'Sistem pelacakan kandidat (Applicant Tracking System) berbasis spreadsheet terotomatisasi dengan kalkulasi SLA rekrutmen, rasio konversi tiap tahapan seleksi (Screening, Psikotes, Wawancara User, Offering), dan dasbor pemantauan status pelamar. Capaian: Memangkas waktu pelaporan status kandidat hingga 45%.',
+          fileName: 'ATS_Recruitment_Pipeline_Tracker_Fandano.xlsx',
+          fileExt: 'xlsx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+          fileDataUrl: null,
+          mockContent: 'SHEET 1: ATS CANDIDATE TRACKER\nID | Nama Kandidat | Posisi Dilamar | Sumber | Tahap Saat Ini | Skor Tes | Status Offering | SLA (Hari)\nCND-001 | Aditya Pratama | Legal & Compliance Officer | LinkedIn | Offering | 92 | Diterima | 14\nCND-002 | Nabila Rahmawati | HR Generalist | JobPortal | User Interview | 88 | Proses | 10'
+        },
+        {
+          id: 'proj-hr-2',
+          title: 'Structured Competency-Based Interview Guide & Scoring Rubric',
+          category: 'HR & Recruitment',
+          description: 'Panduan wawancara terstruktur berbasis metode STAR (Situation, Task, Action, Result) dilengkapi rubrik penilaian objektif skala 1–5 untuk mengukur integritas, pemecahan masalah, dan kecocokan budaya kerja kandidat.',
+          fileName: 'Competency_Interview_Guide_Rubric_Fandano.docx',
+          fileExt: 'docx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+          fileDataUrl: null,
+          mockContent: 'PANDUAN WAWANCARA TERSTRUKTUR BERBASIS KOMPETENSI (STAR METHOD)\nDisusun oleh: Fandano, S.H., CLTS\n\n1. KOMPETENSI: INTEGRITAS & KEPATUHAN\nPertanyaan: Ceritakan situasi ketika Anda menemukan ketidaksesuaian dokumen atau prosedur yang berisiko melanggar aturan.\nRubrik Skor 1-5: Mengevaluasi kejelasan situasi, tindakan korektif, dan dampak kepatuhan.'
+        },
+        {
+          id: 'proj-hr-3',
+          title: 'Employee Onboarding & 90-Day Probation Evaluation Kit',
+          category: 'HR & Recruitment',
+          description: 'Paket orientasi karyawan baru mencakup jadwal induksi hari pertama, daftar periksa fasilitas kerja, serta formulir evaluasi masa percobaan 30-60-90 hari berbasis KPI untuk memastikan retensi talenta baru.',
+          fileName: 'Employee_Onboarding_90Day_Evaluation_Kit.pdf',
+          fileExt: 'pdf',
+          fileMime: 'application/pdf',
+          fileDataUrl: null,
+          mockContent: 'EMPLOYEE ONBOARDING & 90-DAY PROBATION EVALUATION KIT\nPenyusun: Fandano, S.H., CLTS\n\nFase 1 (Hari 1-30): Pengenalan Budaya Perusahaan, SOP Inti, dan Pemahaman Job Description.\nFase 2 (Hari 31-60): Eksekusi Tugas Mandiri & Umpan Balik Supervisor.\nFase 3 (Hari 61-90): Evaluasi Akhir KPI & Rekomendasi Pengangkatan Karyawan.'
+        },
+        {
+          id: 'proj-hr-4',
+          title: 'Job Description & Competency Matrix Corporate Roles',
+          category: 'HR & Recruitment',
+          description: 'Dokumen standar uraian jabatan (Job Description) dan matriks kompetensi teknis maupun perilaku untuk divisi Legal, HR, Operasional, dan Administrasi guna menyelaraskan ekspektasi kinerja dan standar rekrutmen.',
+          fileName: 'Job_Description_Competency_Matrix_Fandano.docx',
+          fileExt: 'docx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+          fileDataUrl: null,
+          mockContent: 'JOB DESCRIPTION & COMPETENCY MATRIX\nDisusun oleh: Fandano, S.H., CLTS\n\nPosisi: Legal & Industrial Relations Officer\nTanggung Jawab Utama:\n1. Menyusun dan meninjau perjanjian kerja (PKWT/PKWTT) serta perjanjian kerjasama vendor.\n2. Memastikan kepatuhan perusahaan terhadap regulasi ketenagakerjaan yang berlaku.'
+        },
+        {
+          id: 'proj-hr-5',
+          title: 'HR Analytics & Employee Turnover Dashboard',
+          category: 'HR & Recruitment',
+          description: 'Model analisis data SDM untuk menghitung tingkat turnover bulanan/tahunan, rasio absensi, distribusi demografi karyawan, serta analisis penyebab pengunduran diri (exit interview analytics).',
+          fileName: 'HR_Analytics_Turnover_Dashboard_Fandano.xlsx',
+          fileExt: 'xlsx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+          fileDataUrl: null,
+          mockContent: 'HR ANALYTICS & TURNOVER SUMMARY\nTotal Headcount: 240 Karyawan | Voluntary Turnover Rate: 4.2% | Rata-rata Masa Kerja: 3.4 Tahun\nRekomendasi Retensi: Penguatan program onboarding dan peninjauan jenjang karier.'
+        },
+
+        // 2. Business Process & SOP (5 Proyek)
+        {
+          id: 'proj-bp-1',
+          title: 'SOP Rekrutmen & Seleksi Karyawan Baru End-to-End',
+          category: 'Business Process & SOP',
+          description: 'Standar Operasional Prosedur lengkap mulai dari pengajuan Manpower Planning (MPP), publikasi lowongan, penyaringan CV, wawancara, verifikasi referensi, hingga penandatanganan kontrak kerja dengan alur waktu terukur.',
+          fileName: 'SOP_Rekrutmen_Seleksi_EndToEnd_Fandano.pdf',
+          fileExt: 'pdf',
+          fileMime: 'application/pdf',
+          fileDataUrl: null,
+          mockContent: 'STANDAR OPERASIONAL PROSEDUR (SOP)\nJudul: Rekrutmen & Seleksi Karyawan Baru End-to-End\nNomor Dokumen: SOP-HR-001\n\n1. User mengajukan Formulir Permintaan Karyawan (FPK).\n2. Tim HR melakukan verifikasi anggaran MPP dan mempublikasikan lowongan maksimal 2 hari kerja.'
+        },
+        {
+          id: 'proj-bp-2',
+          title: 'Business Process Mapping (BPMN 2.0) Administrasi & Pengarsipan',
+          category: 'Business Process & SOP',
+          description: 'Pemetaan alur proses bisnis menggunakan notasi BPMN 2.0 untuk tata kelola surat masuk/keluar, verifikasi berkas hukum, serta digitalisasi arsip guna memangkas waktu pencarian dokumen hingga 60%.',
+          fileName: 'BPMN_Administrasi_Pengarsipan_Fandano.pdf',
+          fileExt: 'pdf',
+          fileMime: 'application/pdf',
+          fileDataUrl: null,
+          mockContent: 'BUSINESS PROCESS MAPPING (BPMN 2.0)\nProses: Tata Kelola Administrasi Berkas & Pengarsipan Digital\nAktor: Staf Administrasi, Verifikator Berkas, Kepala Bagian.\nOutput: Berkas terverifikasi, terindeks digital, dan memiliki nomor register baku.'
+        },
+        {
+          id: 'proj-bp-3',
+          title: 'SOP Penanganan Keluhan, Penagihan & Retensi Pelanggan',
+          category: 'Business Process & SOP',
+          description: 'Prosedur standar komunikasi pelanggan, eskalasi kendala layanan, pencatatan log tiket pada sistem CRM, serta skrip penyelesaian keluhan dan penagihan beretika yang dirancang dari pengalaman lapangan.',
+          fileName: 'SOP_Komunikasi_Retensi_Pelanggan_Fandano.docx',
+          fileExt: 'docx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+          fileDataUrl: null,
+          mockContent: 'SOP PENANGANAN KELUHAN, PENAGIHAN & RETENSI PELANGGAN\nDisusun oleh: Fandano, S.H., CLTS\n\nTahap 1: Verifikasi Identitas & Pencatatan Log CRM.\nTahap 2: Komunikasi Persuasif Sesuai Etika & Regulasi.\nTahap 3: Eskalasi & Follow-up Penyelesaian.'
+        },
+        {
+          id: 'proj-bp-4',
+          title: 'Workflow Otomatisasi Administrasi HR & Payroll Mekari Talenta',
+          category: 'Business Process & SOP',
+          description: 'Alur kerja dan template rekonsiliasi data kehadiran, lembur, cuti, BPJS Kesehatan/Ketenagakerjaan, serta perhitungan PPh 21 yang terintegrasi dengan sistem HRIS Mekari Talenta.',
+          fileName: 'Workflow_HRIS_Payroll_Mekari_Talenta.xlsx',
+          fileExt: 'xlsx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+          fileDataUrl: null,
+          mockContent: 'WORKFLOW ADMINISTRASI HR & PAYROLL (MEKARI TALENTA)\n1. Cut-off Absensi & Lembur (Tanggal 20 setiap bulan)\n2. Validasi Cuti & Izin Sakit di HRIS\n3. Rekonsiliasi Komponen Gaji, BPJS & PPh 21.'
+        },
+        {
+          id: 'proj-bp-5',
+          title: 'Checklist Audit Kelengkapan Berkas Administrasi Instansi',
+          category: 'Business Process & SOP',
+          description: 'Instrumen kendali mutu (Quality Control Checklist) untuk pemeriksaan kelengkapan, keabsahan formal, dan validitas data berkas administrasi maupun perkara agar bebas dari cacat administratif.',
+          fileName: 'Checklist_Audit_Berkas_Administrasi_Fandano.xlsx',
+          fileExt: 'xlsx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+          fileDataUrl: null,
+          mockContent: 'CHECKLIST AUDIT KELENGKAPAN BERKAS ADMINISTRASI\nNo | Item Verifikasi | Dasar Aturan | Status | Catatan Verifikator\n1 | Identitas Resmi & Legalitas Pemohon | SOP Adm-01 | Lengkap | Terverifikasi asli'
+        },
+
+        // 3. Legal & Compliance (4 Proyek)
+        {
+          id: 'proj-lg-1',
+          title: 'Draf Perjanjian Kerja Waktu Tertentu (PKWT) & NDA',
+          category: 'Legal & Compliance',
+          description: 'Templat perjanjian kerja waktu tertentu (PKWT) yang telah disesuaikan dengan ketentuan UU Cipta Kerja & PP No. 35 Tahun 2021, dilengkapi klausul Non-Disclosure Agreement (NDA) untuk perlindungan rahasia perusahaan.',
+          fileName: 'Draf_PKWT_dan_NDA_Terbaru_Fandano.docx',
+          fileExt: 'docx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+          fileDataUrl: null,
+          mockContent: 'PERJANJIAN KERJA WAKTU TERTENTU (PKWT) & PERJANJIAN KERAHASIAAN (NDA)\nDisusun oleh: Fandano, S.H., CLTS\n\nPasal 1: Ruang Lingkup Pekerjaan & Jangka Waktu\nPasal 2: Hak, Kewajiban, Upah & Kompensasi Akhir Kontrak sesuai PP 35/2021.'
+        },
+        {
+          id: 'proj-lg-2',
+          title: 'Kajian Legal Drafting & Penyuntingan Ranperda',
+          category: 'Legal & Compliance',
+          description: 'Analisis teknik penyusunan peraturan perundang-undangan sesuai UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022, mencakup harmonisasi konsiderans, dasar hukum, serta perumusan norma pasal yang lugas.',
+          fileName: 'Kajian_Legal_Drafting_Ranperda_Fandano.pdf',
+          fileExt: 'pdf',
+          fileMime: 'application/pdf',
+          fileDataUrl: null,
+          mockContent: 'KAJIAN LEGAL DRAFTING & PENYUNTINGAN RANCANGAN PERATURAN DAERAH\nPenyusun: Fandano, S.H., CLTS\n\nFokus Kajian:\n1. Kesesuaian hierarki peraturan perundang-undangan.\n2. Ketepatan bahasa hukum (normatif, tidak multitafsir).'
+        },
+        {
+          id: 'proj-lg-3',
+          title: 'SOP Kepatuhan Ketenagakerjaan & Penyelesaian PHI',
+          category: 'Legal & Compliance',
+          description: 'Panduan pencegahan dan penyelesaian perselisihan hubungan industrial (PHI) secara bipartit maupun tripartit, termasuk prosedur penerbitan Surat Peringatan (SP 1–3) yang sah secara hukum ketenagakerjaan.',
+          fileName: 'SOP_Kepatuhan_Ketenagakerjaan_PHI_Fandano.pdf',
+          fileExt: 'pdf',
+          fileMime: 'application/pdf',
+          fileDataUrl: null,
+          mockContent: 'SOP KEPATUHAN KETENAGAKERJAAN & PENYELESAIAN HUBUNGAN INDUSTRIAL\nPenyusun: Fandano, S.H., CLTS\n\n1. Mekanisme Pembinaan & Penerbitan Surat Peringatan (SP I, SP II, SP III).\n2. Tata Cara Perundingan Bipartit & Pembuatan Risalah Perundingan.'
+        },
+        {
+          id: 'proj-lg-4',
+          title: 'Legal Due Diligence & Panduan Perizinan NIB / Halal UMKM',
+          category: 'Legal & Compliance',
+          description: 'Kerangka uji tuntas kepatuhan dokumen usaha serta panduan praktis pendaftaran Nomor Induk Berusaha (NIB) berbasis risiko (OSS RBA) dan sertifikasi halal bagi pelaku usaha.',
+          fileName: 'Legal_Due_Diligence_Perizinan_NIB_Halal.docx',
+          fileExt: 'docx',
+          fileMime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+          fileDataUrl: null,
+          mockContent: 'KERANGKA LEGAL DUE DILIGENCE & PANDUAN PERIZINAN NIB / HALAL\nDisusun oleh: Fandano, S.H., CLTS\n\nArea Pemeriksaan:\nA. Legalitas Badan Usaha & Perizinan OSS RBA (NIB).\nB. Pemenuhan Standar Produk & Sertifikasi Halal.'
+        }
+      ],
+      experiences: [
+        {
+          id: 'exp-1',
+          position: 'Tele Collection Officer',
+          organization: 'PT. Swakarya Insan Mandiri (SIM Group)',
+          type: 'Kerja',
+          period: 'Maret 2026 – Sekarang',
+          description: 'Melakukan komunikasi penagihan dan negosiasi pembayaran kepada nasabah secara persuasif dan sesuai regulasi kepatuhan, memverifikasi serta memperbarui catatan log interaksi pada sistem CRM, dan menjaga pencapaian target kolektibilitas harian.'
+        },
+        {
+          id: 'exp-2',
+          position: 'Magang Bidang Pelaporan dan Koordinasi',
+          organization: 'DP3AP2KB Provinsi Jawa Tengah',
+          type: 'Magang',
+          period: 'April 2025 – Juli 2025',
+          description: 'Menyusun rekapitulasi pelaporan program kerja lintas bidang, melakukan verifikasi kelengkapan berkas administratif, serta mendukung koordinasi dokumentasi kegiatan pemberdayaan perempuan dan perlindungan anak tingkat provinsi.'
+        },
+        {
+          id: 'exp-3',
+          position: 'Magang Bidang Hukum',
+          organization: 'Kejaksaan Negeri Kabupaten Semarang',
+          type: 'Magang',
+          period: 'Maret 2025 – April 2025',
+          description: 'Membantu pemeriksaan kelengkapan formil dan materiil berkas perkara pidana serta perdata dan tata usaha negara (Datun), mencatat register administrasi perkara, dan mendukung penyiapan dokumen persidangan.'
+        },
+        {
+          id: 'exp-4',
+          position: 'Magang Administrasi & Pelayanan Perkara',
+          organization: 'Pengadilan Negeri Jepara',
+          type: 'Magang',
+          period: 'Februari 2025 – Maret 2025',
+          description: 'Melaksanakan pengecekan berkas perkara di bagian kepaniteraan dan Pelayanan Terpadu Satu Pintu (PTSP), membantu pencatatan agenda persidangan, serta memastikan tertib pengarsipan berkas peradilan umum.'
+        },
+        {
+          id: 'exp-5',
+          position: 'Magang Kepaniteraan & Pelayanan Perkara',
+          organization: 'Pengadilan Agama Jepara',
+          type: 'Magang',
+          period: 'Januari 2025 – Februari 2025',
+          description: 'Mendukung verifikasi dokumen pendaftaran perkara perdata agama, pencatatan register putusan/penetapan, serta pengelolaan alur pelayanan informasi bagi para pihak berperkara.'
+        },
+        {
+          id: 'exp-6',
+          position: 'Magang Bagian Hukum (Legal Drafting)',
+          organization: 'Bagian Hukum Setda Kota Bukittinggi',
+          type: 'Magang',
+          period: 'Desember 2023 – Februari 2024',
+          description: 'Terlibat langsung dalam penyuntingan draf Rancangan Peraturan Daerah (Ranperda) dan Peraturan Wali Kota, melakukan harmonisasi norma sesuai teknik legal drafting, serta mendokumentasikan produk hukum daerah.'
+        }
+      ],
+      gallery: [
+        {
+          id: 'gal-1',
+          title: 'Certified Legal & Technical Specialist (CLTS)',
+          category: 'Sertifikat',
+          description: 'Sertifikasi kompetensi keahlian hukum terapan, penyusunan kontrak, dan analisis kepatuhan regulasi.',
+          mediaUrl: createEditorialIllustrationSVG('CERTIFIED LEGAL & TECHNICAL SPECIALIST', 'Gelar Kompetensi: CLTS • Terverifikasi', '#8B1E1E', 'SERTIFIKAT KOMPETENSI'),
+          mediaType: 'image',
+          fileName: 'Sertifikat_CLTS_Fandano.png'
+        },
+        {
+          id: 'gal-2',
+          title: 'Microsoft Excel Proficiency for HR & Data Analytics',
+          category: 'Sertifikat',
+          description: 'Sertifikat pelatihan pengolahan data SDM, PivotTable, XLOOKUP, dan dasbor analitik rekrutmen & turnover.',
+          mediaUrl: createEditorialIllustrationSVG('MICROSOFT EXCEL PROFICIENCY', 'Data Modeling, Pivot & Recruitment Dashboard', '#1E4D2B', 'SERTIFIKAT PELATIHAN'),
+          mediaType: 'image',
+          fileName: 'Sertifikat_Excel_HR_Analytics.png'
+        },
+        {
+          id: 'gal-3',
+          title: 'Mekari Talenta HR Automation & Payroll Administration',
+          category: 'Sertifikat',
+          description: 'Sertifikat penguasaan sistem HRIS Mekari Talenta untuk otomatisasi administrasi kehadiran, cuti, BPJS, dan penggajian.',
+          mediaUrl: createEditorialIllustrationSVG('MEKARI TALENTA HR AUTOMATION', 'Sistem Informasi SDM & Otomatisasi Penggajian', '#1D3557', 'SERTIFIKAT HRIS'),
+          mediaType: 'image',
+          fileName: 'Sertifikat_Mekari_Talenta.png'
+        },
+        {
+          id: 'gal-4',
+          title: 'Legal Drafting & Contract Review Mastery',
+          category: 'Sertifikat',
+          description: 'Sertifikat perancangan perjanjian bisnis, PKWT/PKWTT, dan mitigasi risiko klausul kontrak.',
+          mediaUrl: createEditorialIllustrationSVG('LEGAL DRAFTING & CONTRACT REVIEW', 'Perancangan Perjanjian Kerja & Kontrak Korporasi', '#8B1E1E', 'SERTIFIKAT HUKUM'),
+          mediaType: 'image',
+          fileName: 'Sertifikat_Legal_Drafting.png'
+        },
+        {
+          id: 'gal-5',
+          title: 'Business Process Mapping (BPMN 2.0) & SOP Design',
+          category: 'Sertifikat',
+          description: 'Kompetensi pemetaan proses bisnis standar industri dan penyusunan Standard Operating Procedure (SOP).',
+          mediaUrl: createEditorialIllustrationSVG('BUSINESS PROCESS MAPPING & SOP', 'Standardisasi Prosedur Kerja & Efisiensi Operasional', '#3D405B', 'SERTIFIKAT PROSES BISNIS'),
+          mediaType: 'image',
+          fileName: 'Sertifikat_BPMN_SOP.png'
+        },
+        {
+          id: 'gal-6',
+          title: 'Industrial Relations & Labor Law Compliance',
+          category: 'Sertifikat',
+          description: 'Pelatihan hukum ketenagakerjaan Indonesia, peraturan perusahaan, dan penyelesaian perselisihan hubungan industrial.',
+          mediaUrl: createEditorialIllustrationSVG('INDUSTRIAL RELATIONS & LABOR LAW', 'Kepatuhan Regulasi Ketenagakerjaan & PHI', '#5C2018', 'SERTIFIKAT KETENAGAKERJAAN'),
+          mediaType: 'image',
+          fileName: 'Sertifikat_Industrial_Relations.png'
+        },
+        {
+          id: 'gal-7',
+          title: 'Ijazah & Transkrip S1 Ilmu Hukum (IPK 3,70)',
+          category: 'Sertifikat',
+          description: 'Lulusan Sarjana Hukum (S.H.) Universitas Islam Negeri Walisongo Semarang dengan predikat Sangat Memuaskan.',
+          mediaUrl: createEditorialIllustrationSVG('SARJANA HUKUM (S.H.) — IPK 3,70', 'Fakultas Syariah dan Hukum • UIN Walisongo Semarang', '#8B1E1E', 'ARSIP AKADEMIK'),
+          mediaType: 'image',
+          fileName: 'Arsip_Sarjana_Hukum_Fandano.png'
+        },
+        {
+          id: 'gal-8',
+          title: 'Dokumentasi Magang DP3AP2KB Provinsi Jawa Tengah',
+          category: 'Galeri Kegiatan',
+          description: 'Pelaksanaan tugas pelaporan dan koordinasi program kerja di DP3AP2KB Provinsi Jawa Tengah (April – Juli 2025).',
+          mediaUrl: createEditorialIllustrationSVG('DP3AP2KB PROVINSI JAWA TENGAH', 'Dokumentasi Magang Bidang Pelaporan & Koordinasi', '#1E3A8A', 'GALERI KEGIATAN'),
+          mediaType: 'image',
+          fileName: 'Dokumentasi_DP3AP2KB_Jateng.png'
+        },
+        {
+          id: 'gal-9',
+          title: 'Dokumentasi Magang Kejaksaan Negeri Semarang',
+          category: 'Galeri Kegiatan',
+          description: 'Kegiatan pemeriksaan berkas perkara dan administrasi bidang hukum di Kejaksaan Negeri Semarang.',
+          mediaUrl: createEditorialIllustrationSVG('KEJAKSAAN NEGERI SEMARANG', 'Dokumentasi Magang Bidang Hukum & Pemeriksaan Berkas', '#1F2937', 'GALERI KEGIATAN'),
+          mediaType: 'image',
+          fileName: 'Dokumentasi_Kejari_Semarang.png'
+        },
+        {
+          id: 'gal-10',
+          title: 'Dokumentasi Magang Pengadilan Negeri Jepara & PA Jepara',
+          category: 'Galeri Kegiatan',
+          description: 'Pelayanan administrasi perkara dan kepaniteraan di Pengadilan Negeri Jepara serta Pengadilan Agama Jepara.',
+          mediaUrl: createEditorialIllustrationSVG('PN JEPARA & PA JEPARA', 'Dokumentasi Magang Administrasi & Pelayanan Perkara', '#374151', 'GALERI KEGIATAN'),
+          mediaType: 'image',
+          fileName: 'Dokumentasi_PN_PA_Jepara.png'
+        },
+        {
+          id: 'gal-11',
+          title: 'Dokumentasi Magang Bagian Hukum Setda Kota Bukittinggi',
+          category: 'Galeri Kegiatan',
+          description: 'Penyuntingan draf Ranperda dan harmonisasi produk hukum daerah di Bagian Hukum Setda Kota Bukittinggi.',
+          mediaUrl: createEditorialIllustrationSVG('BAGIAN HUKUM SETDA BUKITTINGGI', 'Dokumentasi Legal Drafting & Penyuntingan Ranperda', '#8B1E1E', 'GALERI KEGIATAN'),
+          mediaType: 'image',
+          fileName: 'Dokumentasi_Setda_Bukittinggi.png'
+        },
+        {
+          id: 'gal-12',
+          title: 'Proyek Pendampingan NIB & Sertifikasi Halal UMKM',
+          category: 'Galeri Kegiatan',
+          description: 'Kegiatan seminar dan pendampingan langsung penerbitan NIB berbasis OSS RBA dan sertifikasi halal bagi pelaku UMKM.',
+          mediaUrl: createEditorialIllustrationSVG('PROYEK LEGALITAS & HALAL UMKM', 'Pendampingan Penerbitan NIB & Sertifikasi Halal UMKM', '#1E4D2B', 'GALERI KEGIATAN'),
+          mediaType: 'image',
+          fileName: 'Dokumentasi_Proyek_UMKM.png'
+        }
+      ]
+    };
+    /* FANDANO_EMBEDDED_DATA_END */
+
+    // =========================================================================
+    // INLINE SVG ICON REGISTRY (100% SELF-CONTAINED UNTUK GITHUB PAGES)
+    // =========================================================================
+    const SVG_ICONS = {
+      'map-pin': '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+      'user-check': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/>',
+      'folder-kanban': '<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><path d="M8 10v4"/><path d="M12 10v2"/><path d="M16 10v6"/>',
+      'briefcase': '<rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+      'award': '<circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>',
+      'edit-3': '<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
+      'pen-square': '<path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4Z"/>',
+      'rotate-ccw': '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
+      'check-circle-2': '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+      'edit': '<path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4Z"/>',
+      'camera': '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',
+      'file-text': '<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/>',
+      'external-link': '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/>',
+      'copy': '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+      'contact': '<path d="M17 18a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2"/><rect width="18" height="18" x="3" y="4" rx="2"/><circle cx="12" cy="10" r="2"/><line x1="8" x2="8" y1="2" y2="4"/><line x1="16" x2="16" y1="2" y2="4"/>',
+      'edit-2': '<path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>',
+      'phone': '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',
+      'mail': '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
+      'linkedin': '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>',
+      'file-badge': '<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><circle cx="12" cy="14" r="3"/><path d="M10.5 16.5 9.5 21l2.5-1.5L14.5 21l-1-4.5"/>',
+      'plus-circle': '<circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/>',
+      'search': '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+      'key-round': '<path d="M2 18v3c0 .6.4 1 1 1h4v-3h3v-3h2l1.4-1.4a6.5 6.5 0 1 0-4-4Z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/>',
+      'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+      'info': '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+      'zap': '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
+      'user-cog': '<circle cx="18" cy="15" r="3"/><circle cx="9" cy="7" r="4"/><path d="M10 15H6a4 4 0 0 0-4 4v2"/><path d="m21.7 16.4-.9-.3"/><path d="m15.2 13.9-.9-.3"/><path d="m16.6 18.7.3-.9"/><path d="m19.1 12.2.3-.9"/><path d="m19.6 18.7-.4-1"/><path d="m16.8 12.3-.4-1"/><path d="m14.3 16.6 1-.4"/><path d="m20.7 13.8 1-.4"/>',
+      'upload': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/>',
+      'save': '<path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/>',
+      'file-plus-2': '<path d="M4 22h14a2 2 0 0 0 2-2V7.5L14.5 2H6a2 2 0 0 0-2 2v4"/><polyline points="14 2 14 8 20 8"/><path d="M3 15h6"/><path d="M6 12v6"/>',
+      'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
+      'download': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>',
+      'shield-check': '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/>',
+      'log-out': '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/>',
+      'lock': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+      'trash-2': '<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/>',
+      'book-open': '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+      'calendar': '<rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/>',
+      'building-2': '<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/>',
+      'file-check-2': '<path d="M4 22h14a2 2 0 0 0 2-2V7.5L14.5 2H6a2 2 0 0 0-2 2v4"/><polyline points="14 2 14 8 20 8"/><path d="m3 15 2 2 4-4"/>',
+      'zoom-in': '<circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/>',
+      'eye': '<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>',
+      'file-code-2': '<path d="M4 22h14a2 2 0 0 0 2-2V7.5L14.5 2H6a2 2 0 0 0-2 2v4"/><polyline points="14 2 14 8 20 8"/><path d="m9 18 3-3-3-3"/><path d="m5 12-3 3 3 3"/>'
+    };
+
+    function renderInlineIcons() {
+      document.querySelectorAll('[data-lucide]').forEach(el => {
+        const name = el.getAttribute('data-lucide');
+        const inner = SVG_ICONS[name];
+        if (inner) {
+          const cls = el.getAttribute('class') || 'w-4 h-4';
+          el.outerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="${cls}" aria-hidden="true">${inner}</svg>`;
+        }
+      });
+    }
+
+    const lucide = { createIcons: renderInlineIcons };
+
+    // =========================================================================
+    // EXPORT SINGLE-FILE INDEX.HTML FOR GITHUB PAGES DEPLOYMENT
+    // =========================================================================
+    function exportGitHubReadyHTML() {
+      try {
+        const rawDoc = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const startMarker = '/* FANDANO_EMBEDDED_DATA_START */';
+        const endMarker = '/* FANDANO_EMBEDDED_DATA_END */';
+        const startIdx = rawDoc.indexOf(startMarker);
+        const endIdx = rawDoc.indexOf(endMarker);
+
+        if (startIdx === -1 || endIdx === -1) {
+          showToast('Gagal mengekspor: Penanda data tidak ditemukan.', 'error');
+          return;
+        }
+
+        const serializedState = JSON.stringify(appState, null, 2);
+        const replacementBlock = `${startMarker}\n    const INITIAL_DATA = ${serializedState};\n    ${endMarker}`;
+        let updatedHtml = rawDoc.slice(0, startIdx) + replacementBlock + rawDoc.slice(endIdx + endMarker.length);
+
+        // Pastikan file hasil ekspor terbuka dalam Mode Pengunjung (bukan mode edit terbuka)
+        updatedHtml = updatedHtml.replace(/localStorage\.getItem\(OWNER_AUTH_KEY\)\s*===\s*'true'/g, 'false');
+
+        const blob = new Blob([updatedHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'index.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+
+        showToast('File index.html siap GitHub Pages berhasil diunduh! Unggah file ini ke repositori GitHub Anda.', 'success');
+      } catch (err) {
+        console.error('Gagal mengekspor index.html:', err);
+        showToast('Terjadi kendala saat mengekspor file index.html.', 'error');
+      }
+    }
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    let appState = null;
+    let isOwnerLoggedIn = false;
+    let currentProjectFilter = 'ALL';
+    let currentGalleryFilter = 'ALL';
+    let tempUploadedProjectFile = null;
+    let tempUploadedGalleryFile = null;
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          appState = JSON.parse(saved);
+          if (!appState.profile.cvUrl) {
+            appState.profile.cvUrl = DEFAULT_CV_URL;
+          }
+        } else {
+          appState = JSON.parse(JSON.stringify(INITIAL_DATA));
+          saveState(false);
+        }
+      } catch (e) {
+        console.error('Gagal memuat state dari localStorage:', e);
+        appState = JSON.parse(JSON.stringify(INITIAL_DATA));
+      }
+      isOwnerLoggedIn = localStorage.getItem(OWNER_AUTH_KEY) === 'true';
+    }
+
+    function saveState(showNotify = true) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+        if (showNotify) {
+          showToast('Perubahan berhasil disimpan secara permanen.', 'success');
+        }
+      } catch (e) {
+        console.error('Penyimpanan penuh:', e);
+        showToast('Peringatan: Ukuran file terlalu besar untuk penyimpanan browser. Gunakan file di bawah 2MB.', 'error');
+      }
+    }
+
+    // =========================================================================
+    // TOAST NOTIFICATION
+    // =========================================================================
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const bgClass = type === 'success' ? 'bg-ink border-emerald-500 text-paper' :
+                      type === 'error' ? 'bg-crimson border-red-300 text-white' :
+                      'bg-ink border-amber-400 text-paper';
+
+      toast.className = `pointer-events-auto border-l-4 ${bgClass} px-4 py-3 shadow-xl text-xs sm:text-sm font-medium flex items-center justify-between gap-3 fade-in-up`;
+      toast.innerHTML = `
+        <span>${message}</span>
+        <button onclick="this.parentElement.remove()" class="text-white/70 hover:text-white">✕</button>
+      `;
+      container.appendChild(toast);
+      setTimeout(() => {
+        if (toast.parentElement) toast.remove();
+      }, 4000);
+    }
+
+    // =========================================================================
+    // DYNAMIC DATE
+    // =========================================================================
+    function renderDynamicDate() {
+      const now = new Date();
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      const formatted = now.toLocaleDateString('id-ID', options);
+      document.getElementById('dynamic-date').textContent = `Edisi ${formatted}`;
+      document.getElementById('top-date-mono').textContent = formatted.toUpperCase();
+      document.getElementById('footer-year').textContent = now.getFullYear();
+    }
+
+    // =========================================================================
+    // OWNER AUTHENTICATION & UI MODE
+    // =========================================================================
+    function renderOwnerToolbar() {
+      const toolbar = document.getElementById('owner-toolbar');
+      const banner = document.getElementById('owner-mode-banner');
+      const modeBadge = document.getElementById('mode-indicator-badge');
+      const btnInlineEditProfile = document.getElementById('btn-inline-edit-profile');
+      const btnContactEditProfile = document.getElementById('btn-contact-edit-profile');
+      const btnChangePhotoSmall = document.getElementById('btn-change-photo-small');
+      const btnAddProject = document.getElementById('btn-add-project');
+      const btnAddExp = document.getElementById('btn-add-experience');
+      const btnAddGal = document.getElementById('btn-add-gallery');
+
+      if (isOwnerLoggedIn) {
+        toolbar.innerHTML = `
+          <span class="px-2 py-0.5 bg-crimson text-white font-mono font-bold text-[11px] flex items-center gap-1">
+            <i data-lucide="shield-check" class="w-3 h-3"></i> MODE PEMILIK AKTIF
+          </span>
+          <button onclick="exportGitHubReadyHTML()" class="px-2.5 py-1 bg-emerald-700 hover:bg-emerald-600 text-white font-mono font-bold text-[11px] transition flex items-center gap-1">
+            <i data-lucide="file-code-2" class="w-3 h-3"></i> Ekspor index.html untuk GitHub
+          </button>
+          <button onclick="resetToDefaultData()" class="px-2.5 py-1 bg-neutral-800 hover:bg-neutral-700 text-neutral-200 font-mono text-[11px] transition flex items-center gap-1">
+            <i data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset Default
+          </button>
+          <button onclick="logoutOwner()" class="px-2.5 py-1 bg-amber-400 hover:bg-amber-300 text-ink font-mono font-bold text-[11px] transition flex items-center gap-1">
+            <i data-lucide="log-out" class="w-3 h-3"></i> Keluar Mode Edit
+          </button>
+        `;
+        modeBadge.textContent = 'MODE: PEMILIK (EDIT)';
+        modeBadge.className = 'px-2 py-0.5 bg-crimson text-white text-[10px] font-bold uppercase tracking-wider';
+        banner.classList.remove('hidden');
+        btnInlineEditProfile.classList.remove('hidden');
+        btnContactEditProfile.classList.remove('hidden');
+        btnChangePhotoSmall.classList.remove('hidden');
+        btnAddProject.classList.remove('hidden');
+        btnAddExp.classList.remove('hidden');
+        btnAddGal.classList.remove('hidden');
+      } else {
+        toolbar.innerHTML = `
+          <button onclick="openLoginModal()" class="px-3 py-1 bg-crimson hover:bg-crimsonHover text-white font-mono font-bold text-[11px] transition flex items-center gap-1.5">
+            <i data-lucide="lock" class="w-3 h-3"></i> Login Pemilik
+          </button>
+        `;
+        modeBadge.textContent = 'MODE: PENGUNJUNG';
+        modeBadge.className = 'px-2 py-0.5 bg-paperSoft border border-ink text-ink text-[10px] font-bold uppercase tracking-wider';
+        banner.classList.add('hidden');
+        btnInlineEditProfile.classList.add('hidden');
+        btnContactEditProfile.classList.add('hidden');
+        btnChangePhotoSmall.classList.add('hidden');
+        btnAddProject.classList.add('hidden');
+        btnAddExp.classList.add('hidden');
+        btnAddGal.classList.add('hidden');
+      }
+
+      lucide.createIcons();
+    }
+
+    function openLoginModal() {
+      document.getElementById('owner-id-input').value = '';
+      const pwdInput = document.getElementById('owner-password-input');
+      pwdInput.value = '';
+      pwdInput.type = 'password';
+      document.getElementById('eye-icon-open').classList.remove('hidden');
+      document.getElementById('eye-icon-closed').classList.add('hidden');
+      document.getElementById('login-error-msg').classList.add('hidden');
+      openModal('modal-login');
+    }
+
+    function togglePasswordVisibility() {
+      const pwdInput = document.getElementById('owner-password-input');
+      const eyeOpen = document.getElementById('eye-icon-open');
+      const eyeClosed = document.getElementById('eye-icon-closed');
+      if (pwdInput.type === 'password') {
+        pwdInput.type = 'text';
+        eyeOpen.classList.add('hidden');
+        eyeClosed.classList.remove('hidden');
+      } else {
+        pwdInput.type = 'password';
+        eyeOpen.classList.remove('hidden');
+        eyeClosed.classList.add('hidden');
+      }
+    }
+
+    function handleOwnerLogin(event) {
+      event.preventDefault();
+      const inputId = document.getElementById('owner-id-input').value.trim();
+      const inputPw = document.getElementById('owner-password-input').value;
+      const errEl = document.getElementById('login-error-msg');
+
+      if (inputId === OWNER_ID && inputPw === OWNER_PW) {
+        errEl.classList.add('hidden');
+        isOwnerLoggedIn = true;
+        localStorage.setItem(OWNER_AUTH_KEY, 'true');
+        closeModal('modal-login');
+        refreshAllUI();
+        showToast('Selamat datang, Fandano! Mode penyunting pemilik telah aktif.', 'success');
+      } else {
+        errEl.classList.remove('hidden');
+        showToast('ID Pemilik atau Kata Sandi salah.', 'error');
+      }
+    }
+
+    function logoutOwner() {
+      saveState(false);
+      isOwnerLoggedIn = false;
+      localStorage.removeItem(OWNER_AUTH_KEY);
+      refreshAllUI();
+      showToast('Perubahan tersimpan. Anda keluar dari mode penyunting.', 'info');
+    }
+
+    function resetToDefaultData() {
+      appState = JSON.parse(JSON.stringify(INITIAL_DATA));
+      saveState(false);
+      refreshAllUI();
+      showToast('Seluruh data portofolio berhasil dikembalikan ke pengaturan default.', 'success');
+    }
+
+    // =========================================================================
+    // PROFILE RENDERING & EDITING (TERMASUK FOTO 115x140px & URL CV DI 2 TEMPAT)
+    // =========================================================================
+    function renderProfile() {
+      const p = appState.profile;
+      const cvUrl = p.cvUrl || DEFAULT_CV_URL;
+
+      document.getElementById('profile-name').textContent = p.name;
+      document.getElementById('profile-role').textContent = p.role;
+      document.getElementById('profile-summary').textContent = p.summary;
+      document.getElementById('profile-photo').src = p.photoUrl || createCompactPortraitSVG();
+
+      // 1. Update URL CV di bagian Tulisan Profil
+      const profileCvLink = document.getElementById('profile-cv-link');
+      profileCvLink.textContent = cvUrl;
+      profileCvLink.href = cvUrl;
+
+      const profileCvOpenBtn = document.getElementById('profile-cv-open-btn');
+      profileCvOpenBtn.href = cvUrl;
+
+      // 2. Update Informasi Kontak & URL CV di bilah Informasi Kontak
+      document.getElementById('contact-location').textContent = p.location;
+
+      const phoneEl = document.getElementById('contact-phone');
+      phoneEl.textContent = p.phone;
+      const cleanWa = p.phone.replace(/[^0-9]/g, '').replace(/^0/, '62');
+      phoneEl.href = `https://wa.me/${cleanWa}`;
+
+      const emailEl = document.getElementById('contact-email');
+      emailEl.textContent = p.email;
+      emailEl.href = `mailto:${p.email}`;
+
+      const liEl = document.getElementById('contact-linkedin');
+      liEl.textContent = p.linkedin;
+      liEl.href = p.linkedin.startsWith('http') ? p.linkedin : `https://${p.linkedin}`;
+
+      const contactCvLink = document.getElementById('contact-cv-link');
+      contactCvLink.textContent = cvUrl;
+      contactCvLink.href = cvUrl;
+      contactCvLink.title = cvUrl;
+    }
+
+    function openProfileEditModal() {
+      const p = appState.profile;
+      document.getElementById('edit-profile-name').value = p.name;
+      document.getElementById('edit-profile-role').value = p.role;
+      document.getElementById('edit-profile-summary').value = p.summary;
+      document.getElementById('edit-profile-cv-url').value = p.cvUrl || DEFAULT_CV_URL;
+      document.getElementById('edit-contact-location').value = p.location;
+      document.getElementById('edit-contact-phone').value = p.phone;
+      document.getElementById('edit-contact-email').value = p.email;
+      document.getElementById('edit-contact-linkedin').value = p.linkedin;
+      openModal('modal-profile');
+    }
+
+    function saveProfileEdit(event) {
+      event.preventDefault();
+      appState.profile.name = document.getElementById('edit-profile-name').value.trim();
+      appState.profile.role = document.getElementById('edit-profile-role').value.trim();
+      appState.profile.summary = document.getElementById('edit-profile-summary').value.trim();
+      appState.profile.cvUrl = document.getElementById('edit-profile-cv-url').value.trim() || DEFAULT_CV_URL;
+      appState.profile.location = document.getElementById('edit-contact-location').value.trim();
+      appState.profile.phone = document.getElementById('edit-contact-phone').value.trim();
+      appState.profile.email = document.getElementById('edit-contact-email').value.trim();
+      appState.profile.linkedin = document.getElementById('edit-contact-linkedin').value.trim();
+
+      saveState(true);
+      renderProfile();
+      closeModal('modal-profile');
+    }
+
+    function handleProfilePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        appState.profile.photoUrl = e.target.result;
+        saveState(true);
+        renderProfile();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function copyTextFallback(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast(successMsg, 'success');
+    }
+
+    function copyCvUrl() {
+      const cvUrl = appState.profile.cvUrl || DEFAULT_CV_URL;
+      copyTextFallback(cvUrl, 'Tautan URL CV berhasil disalin ke clipboard.');
+    }
+
+    function copyContactInfo() {
+      const p = appState.profile;
+      const text = `${p.name} — ${p.role}\nLokasi: ${p.location}\nTelepon/WA: ${p.phone}\nEmail: ${p.email}\nLinkedIn: ${p.linkedin}\nURL CV: ${p.cvUrl || DEFAULT_CV_URL}`;
+      copyTextFallback(text, 'Seluruh informasi kontak & URL CV berhasil disalin.');
+    }
+
+    // =========================================================================
+    // PROJECTS CRUD & FILE DOWNLOAD / UPLOAD (.docx, .xlsx, .pdf)
+    // =========================================================================
+    function updateProjectCounts() {
+      const all = appState.projects.length;
+      const hr = appState.projects.filter(p => p.category === 'HR & Recruitment').length;
+      const bp = appState.projects.filter(p => p.category === 'Business Process & SOP').length;
+      const legal = appState.projects.filter(p => p.category === 'Legal & Compliance').length;
+
+      document.getElementById('count-all').textContent = all;
+      document.getElementById('count-hr').textContent = hr;
+      document.getElementById('count-bp').textContent = bp;
+      document.getElementById('count-legal').textContent = legal;
+    }
+
+    function setProjectFilter(category) {
+      currentProjectFilter = category;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'filter-btn active px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition bg-ink text-paper';
+        } else {
+          btn.className = 'filter-btn px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition bg-paperCard text-ink border border-borderMuted hover:border-ink';
+        }
+      });
+      renderProjects();
+    }
+
+    function getFileBadgeStyle(ext) {
+      const clean = (ext || 'pdf').toLowerCase();
+      if (clean === 'xlsx') return { label: 'XLSX', color: 'bg-emerald-800 text-white' };
+      if (clean === 'docx') return { label: 'DOCX', color: 'bg-blue-900 text-white' };
+      return { label: 'PDF', color: 'bg-crimson text-white' };
+    }
+
+    function renderProjects() {
+      updateProjectCounts();
+      const grid = document.getElementById('projects-grid');
+      const keyword = (document.getElementById('project-search').value || '').toLowerCase().trim();
+
+      const filtered = appState.projects.filter(proj => {
+        const matchCat = currentProjectFilter === 'ALL' || proj.category === currentProjectFilter;
+        const matchKey = !keyword ||
+          proj.title.toLowerCase().includes(keyword) ||
+          proj.description.toLowerCase().includes(keyword) ||
+          proj.category.toLowerCase().includes(keyword);
+        return matchCat && matchKey;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-paperSoft border border-dashed border-ink p-8 text-center">
+            <p class="font-serif italic text-archive text-sm">Tidak ada arsip proyek yang sesuai dengan filter atau pencarian Anda.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(proj => {
+        const badge = getFileBadgeStyle(proj.fileExt);
+        const ownerControls = isOwnerLoggedIn ? `
+          <div class="flex items-center gap-1.5 pt-3 mt-3 border-t border-dashed border-borderMuted">
+            <button onclick="openProjectModal('${proj.id}')" class="flex-1 py-1.5 px-2.5 bg-paperCard hover:bg-ink hover:text-paper text-ink border border-borderMuted text-xs font-bold transition flex items-center justify-center gap-1">
+              <i data-lucide="edit-2" class="w-3.5 h-3.5"></i> Edit
+            </button>
+            <button onclick="deleteProject('${proj.id}')" class="py-1.5 px-2.5 bg-red-50 hover:bg-crimson hover:text-white text-crimson border border-crimson/40 text-xs font-bold transition flex items-center justify-center gap-1">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Hapus
+            </button>
+          </div>
+        ` : '';
+
+        return `
+          <article class="newspaper-card p-5 flex flex-col justify-between fade-in-up">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-crimson bg-crimson/10 px-2 py-0.5">
+                  ${escapeHTML(proj.category)}
+                </span>
+                <span class="px-2 py-0.5 font-mono text-[10px] font-extrabold uppercase tracking-wider ${badge.color}">
+                  .${badge.label}
+                </span>
+              </div>
+
+              <h3 class="font-masthead font-bold text-lg sm:text-xl text-ink leading-snug mb-2.5">
+                ${escapeHTML(proj.title)}
+              </h3>
+
+              <p class="text-xs sm:text-sm text-archive leading-relaxed line-clamp-3 mb-4">
+                ${escapeHTML(proj.description)}
+              </p>
+            </div>
+
+            <div>
+              <div class="bg-paperCard border border-borderMuted px-3 py-2 mb-3 flex items-center gap-2">
+                <i data-lucide="file-text" class="w-4 h-4 text-ink shrink-0"></i>
+                <span class="font-mono text-[11px] font-medium text-ink truncate" title="${escapeHTML(proj.fileName)}">
+                  ${escapeHTML(proj.fileName)}
+                </span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button onclick="openProjectDetail('${proj.id}')" class="flex-1 py-2 px-3 bg-paperCard hover:bg-paperSoft border border-ink text-ink text-xs font-bold transition flex items-center justify-center gap-1.5">
+                  <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Baca Detail
+                </button>
+                <button onclick="downloadProjectFile('${proj.id}')" class="py-2 px-3 bg-ink hover:bg-crimson text-paper text-xs font-bold transition flex items-center justify-center gap-1.5" title="Unduh Lampiran (${proj.fileName})">
+                  <i data-lucide="download" class="w-3.5 h-3.5"></i> Unduh
+                </button>
+              </div>
+
+              ${ownerControls}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function openProjectModal(projectId = null) {
+      tempUploadedProjectFile = null;
+      document.getElementById('project-file-input').value = '';
+
+      if (projectId) {
+        const proj = appState.projects.find(p => p.id === projectId);
+        if (!proj) return;
+        document.getElementById('modal-project-title').textContent = 'Edit Proyek & Lampiran';
+        document.getElementById('project-edit-id').value = proj.id;
+        document.getElementById('project-title-input').value = proj.title;
+        document.getElementById('project-category-input').value = proj.category;
+        document.getElementById('project-desc-input').value = proj.description;
+        document.getElementById('current-project-file-info').innerHTML = `File aktif saat ini: <strong class="text-ink">${escapeHTML(proj.fileName)}</strong>. Unggah file baru jika ingin menggantinya.`;
+      } else {
+        document.getElementById('modal-project-title').textContent = 'Tambah Proyek Baru';
+        document.getElementById('project-edit-id').value = '';
+        document.getElementById('project-title-input').value = '';
+        document.getElementById('project-category-input').value = 'HR & Recruitment';
+        document.getElementById('project-desc-input').value = '';
+        document.getElementById('current-project-file-info').textContent = 'Unggah file lampiran (.docx, .xlsx, atau .pdf). Jika kosong, sistem membuat dokumen ringkasan PDF otomatis.';
+      }
+
+      openModal('modal-project');
+    }
+
+    function handleProjectFileSelect(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const ext = file.name.split('.').pop().toLowerCase();
+      if (!['docx', 'xlsx', 'pdf'].includes(ext)) {
+        showToast('Format file tidak didukung. Harap pilih file .docx, .xlsx, atau .pdf.', 'error');
+        event.target.value = '';
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        tempUploadedProjectFile = {
+          fileName: file.name,
+          fileExt: ext,
+          fileMime: file.type || getMimeFromExt(ext),
+          fileDataUrl: e.target.result
+        };
+        document.getElementById('current-project-file-info').innerHTML = `File baru siap disimpan: <strong class="text-crimson">${escapeHTML(file.name)}</strong>`;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function getMimeFromExt(ext) {
+      if (ext === 'xlsx') return 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
+      if (ext === 'docx') return 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+      return 'application/pdf';
+    }
+
+    function saveProjectForm(event) {
+      event.preventDefault();
+      const editId = document.getElementById('project-edit-id').value;
+      const title = document.getElementById('project-title-input').value.trim();
+      const category = document.getElementById('project-category-input').value;
+      const description = document.getElementById('project-desc-input').value.trim();
+
+      if (editId) {
+        const idx = appState.projects.findIndex(p => p.id === editId);
+        if (idx !== -1) {
+          appState.projects[idx].title = title;
+          appState.projects[idx].category = category;
+          appState.projects[idx].description = description;
+          if (tempUploadedProjectFile) {
+            appState.projects[idx].fileName = tempUploadedProjectFile.fileName;
+            appState.projects[idx].fileExt = tempUploadedProjectFile.fileExt;
+            appState.projects[idx].fileMime = tempUploadedProjectFile.fileMime;
+            appState.projects[idx].fileDataUrl = tempUploadedProjectFile.fileDataUrl;
+          }
+        }
+      } else {
+        const slugName = title.replace(/[^a-zA-Z0-9]/g, '_').slice(0, 35);
+        const newProject = {
+          id: 'proj-' + Date.now(),
+          title,
+          category,
+          description,
+          fileName: tempUploadedProjectFile ? tempUploadedProjectFile.fileName : `${slugName}_Fandano.pdf`,
+          fileExt: tempUploadedProjectFile ? tempUploadedProjectFile.fileExt : 'pdf',
+          fileMime: tempUploadedProjectFile ? tempUploadedProjectFile.fileMime : 'application/pdf',
+          fileDataUrl: tempUploadedProjectFile ? tempUploadedProjectFile.fileDataUrl : null,
+          mockContent: `DOKUMEN PORTOFOLIO: ${title.toUpperCase()}\nKategori: ${category}\nPenyusun: ${appState.profile.name}\n\nDeskripsi:\n${description}`
+        };
+        appState.projects.unshift(newProject);
+      }
+
+      saveState(true);
+      renderProjects();
+      closeModal('modal-project');
+    }
+
+    function deleteProject(projectId) {
+      appState.projects = appState.projects.filter(p => p.id !== projectId);
+      saveState(true);
+      renderProjects();
+    }
+
+    function openProjectDetail(projectId) {
+      const proj = appState.projects.find(p => p.id === projectId);
+      if (!proj) return;
+
+      const badge = getFileBadgeStyle(proj.fileExt);
+      document.getElementById('detail-project-category').textContent = proj.category;
+      document.getElementById('detail-project-title').textContent = proj.title;
+      document.getElementById('detail-project-desc').textContent = proj.description;
+
+      const badgeEl = document.getElementById('detail-file-badge');
+      badgeEl.textContent = badge.label;
+      badgeEl.className = `w-11 h-11 flex items-center justify-center font-mono font-bold text-xs uppercase shrink-0 ${badge.color}`;
+
+      document.getElementById('detail-file-name').textContent = proj.fileName;
+      document.getElementById('detail-file-size').textContent = proj.fileDataUrl ? 'Lampiran File Unggahan Pemilik' : `Dokumen Standar (.${badge.label})`;
+
+      const dlBtn = document.getElementById('detail-download-btn');
+      dlBtn.onclick = () => downloadProjectFile(proj.id);
+
+      openModal('modal-project-detail');
+    }
+
+    function downloadProjectFile(projectId) {
+      const proj = appState.projects.find(p => p.id === projectId);
+      if (!proj) return;
+
+      if (proj.fileDataUrl) {
+        const a = document.createElement('a');
+        a.href = proj.fileDataUrl;
+        a.download = proj.fileName;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        showToast(`Mengunduh "${proj.fileName}"...`, 'success');
+        return;
+      }
+
+      let blob;
+      const ext = (proj.fileExt || 'pdf').toLowerCase();
+      const bodyText = `${proj.title}\nKategori: ${proj.category}\nOleh: ${appState.profile.name}\n====================================================\n\n${proj.description}\n\n--- RINGKASAN ISI DOKUMEN ---\n${proj.mockContent || ''}`;
+
+      if (ext === 'pdf') {
+        const pdfSafeText = bodyText.replace(/[^\x20-\x7E\n]/g, ' ').replace(/\(/g, '[').replace(/\)/g, ']');
+        const lines = pdfSafeText.split('\n').slice(0, 28);
+        let textOps = 'BT /F1 11 Tf 50 750 Td 14 TL ';
+        lines.forEach(line => {
+          textOps += `(${line.slice(0, 82)}) Tj T* `;
+        });
+        textOps += 'ET';
+
+        const pdfContent = `%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R >> >> /MediaBox [0 0 612 792] /Contents 5 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Length ${textOps.length} >> stream
+${textOps}
+endstream endobj
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000060 00000 n 
+0000000117 00000 n 
+0000000224 00000 n 
+0000000292 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+${345 + textOps.length}
+%%EOF`;
+        blob = new Blob([pdfContent], { type: 'application/pdf' });
+      } else if (ext === 'xlsx') {
+        const xmlExcel = `<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+ <Worksheet ss:Name="Portofolio_Fandano">
+  <Table>
+   <Row><Cell><Data ss:Type="String">${escapeXML(proj.title)}</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Kategori: ${escapeXML(proj.category)}</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">Penyusun: ${escapeXML(appState.profile.name)}</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String"></Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">${escapeXML(proj.description)}</Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String"></Data></Cell></Row>
+   <Row><Cell><Data ss:Type="String">${escapeXML(proj.mockContent || '')}</Data></Cell></Row>
+  </Table>
+ </Worksheet>
+</Workbook>`;
+        blob = new Blob([xmlExcel], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+      } else {
+        const docHtml = `<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head><meta charset='utf-8'><title>${escapeHTML(proj.title)}</title></head>
+<body style="font-family: Calibri, sans-serif; line-height: 1.5;">
+  <h1 style="color: #8B1E1E; border-bottom: 2px solid #141414; padding-bottom: 6px;">${escapeHTML(proj.title)}</h1>
+  <p><strong>Kategori:</strong> ${escapeHTML(proj.category)}<br/>
+  <strong>Penyusun:</strong> ${escapeHTML(appState.profile.name)}</p>
+  <h3>Deskripsi Eksekutif</h3>
+  <p>${escapeHTML(proj.description)}</p>
+  <h3>Struktur & Isi Dokumen</h3>
+  <pre style="font-family: Calibri, sans-serif; white-space: pre-wrap;">${escapeHTML(proj.mockContent || '')}</pre>
+</body></html>`;
+        blob = new Blob(['\ufeff', docHtml], { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+      }
+
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = proj.fileName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Mengunduh "${proj.fileName}"...`, 'success');
+    }
+
+    // =========================================================================
+    // EXPERIENCES CRUD
+    // =========================================================================
+    function renderExperiences() {
+      const container = document.getElementById('experience-list');
+      if (appState.experiences.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full bg-paperSoft border border-dashed border-ink p-8 text-center">
+            <p class="font-serif italic text-archive text-sm">Belum ada catatan pengalaman yang ditambahkan.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = appState.experiences.map(exp => {
+        const typeBadge = exp.type === 'Kerja' ? 'bg-ink text-paper' :
+                          exp.type === 'Organisasi' ? 'bg-amber-800 text-white' :
+                          'bg-crimson text-white';
+
+        const ownerActions = isOwnerLoggedIn ? `
+          <div class="flex items-center gap-2 mt-4 pt-3 border-t border-dashed border-borderMuted">
+            <button onclick="openExperienceModal('${exp.id}')" class="px-3 py-1 bg-paperCard hover:bg-ink hover:text-paper text-ink border border-borderMuted text-xs font-bold transition flex items-center gap-1">
+              <i data-lucide="edit-2" class="w-3 h-3"></i> Edit
+            </button>
+            <button onclick="deleteExperience('${exp.id}')" class="px-3 py-1 bg-red-50 hover:bg-crimson hover:text-white text-crimson border border-crimson/40 text-xs font-bold transition flex items-center gap-1">
+              <i data-lucide="trash-2" class="w-3 h-3"></i> Hapus
+            </button>
+          </div>
+        ` : '';
+
+        return `
+          <article class="newspaper-card p-5 sm:p-6 relative fade-in-up">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest ${typeBadge}">
+                ${escapeHTML(exp.type || 'Magang')}
+              </span>
+              <span class="font-mono text-xs font-semibold text-archive flex items-center gap-1">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-crimson"></i>
+                ${escapeHTML(exp.period)}
+              </span>
+            </div>
+
+            <h3 class="font-masthead font-bold text-lg sm:text-xl text-ink leading-snug">
+              ${escapeHTML(exp.position)}
+            </h3>
+
+            <p class="text-xs sm:text-sm font-bold text-crimson mt-1 mb-3 flex items-center gap-1.5">
+              <i data-lucide="building-2" class="w-3.5 h-3.5 shrink-0"></i>
+              ${escapeHTML(exp.organization)}
+            </p>
+
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+              ${escapeHTML(exp.description)}
+            </p>
+
+            ${ownerActions}
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function openExperienceModal(expId = null) {
+      if (expId) {
+        const exp = appState.experiences.find(e => e.id === expId);
+        if (!exp) return;
+        document.getElementById('modal-exp-title').textContent = 'Edit Pengalaman';
+        document.getElementById('exp-edit-id').value = exp.id;
+        document.getElementById('exp-position-input').value = exp.position;
+        document.getElementById('exp-org-input').value = exp.organization;
+        document.getElementById('exp-type-input').value = exp.type || 'Magang';
+        document.getElementById('exp-period-input').value = exp.period;
+        document.getElementById('exp-desc-input').value = exp.description;
+      } else {
+        document.getElementById('modal-exp-title').textContent = 'Tambah Pengalaman Baru';
+        document.getElementById('exp-edit-id').value = '';
+        document.getElementById('exp-position-input').value = '';
+        document.getElementById('exp-org-input').value = '';
+        document.getElementById('exp-type-input').value = 'Kerja';
+        document.getElementById('exp-period-input').value = '';
+        document.getElementById('exp-desc-input').value = '';
+      }
+      openModal('modal-experience');
+    }
+
+    function saveExperienceForm(event) {
+      event.preventDefault();
+      const editId = document.getElementById('exp-edit-id').value;
+      const position = document.getElementById('exp-position-input').value.trim();
+      const organization = document.getElementById('exp-org-input').value.trim();
+      const type = document.getElementById('exp-type-input').value;
+      const period = document.getElementById('exp-period-input').value.trim();
+      const description = document.getElementById('exp-desc-input').value.trim();
+
+      if (editId) {
+        const idx = appState.experiences.findIndex(e => e.id === editId);
+        if (idx !== -1) {
+          appState.experiences[idx] = { ...appState.experiences[idx], position, organization, type, period, description };
+        }
+      } else {
+        appState.experiences.unshift({
+          id: 'exp-' + Date.now(),
+          position,
+          organization,
+          type,
+          period,
+          description
+        });
+      }
+
+      saveState(true);
+      renderExperiences();
+      closeModal('modal-experience');
+    }
+
+    function deleteExperience(expId) {
+      appState.experiences = appState.experiences.filter(e => e.id !== expId);
+      saveState(true);
+      renderExperiences();
+    }
+
+    // =========================================================================
+    // CERTIFICATES & GALLERY CRUD + LIGHTBOX
+    // =========================================================================
+    function updateGalleryCounts() {
+      const all = appState.gallery.length;
+      const cert = appState.gallery.filter(g => g.category === 'Sertifikat').length;
+      const photo = appState.gallery.filter(g => g.category === 'Galeri Kegiatan').length;
+
+      document.getElementById('gcount-all').textContent = all;
+      document.getElementById('gcount-cert').textContent = cert;
+      document.getElementById('gcount-photo').textContent = photo;
+    }
+
+    function setGalleryFilter(category) {
+      currentGalleryFilter = category;
+      document.querySelectorAll('.gfilter-btn').forEach(btn => {
+        if (btn.dataset.gfilter === category) {
+          btn.className = 'gfilter-btn active px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider bg-ink text-paper transition';
+        } else {
+          btn.className = 'gfilter-btn px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider bg-paperCard text-ink border border-borderMuted hover:border-ink transition';
+        }
+      });
+      renderGallery();
+    }
+
+    function renderGallery() {
+      updateGalleryCounts();
+      const grid = document.getElementById('gallery-grid');
+      const filtered = appState.gallery.filter(item =>
+        currentGalleryFilter === 'ALL' || item.category === currentGalleryFilter
+      );
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-paperSoft border border-dashed border-ink p-8 text-center">
+            <p class="font-serif italic text-archive text-sm">Tidak ada item sertifikat atau galeri pada kategori ini.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const isPdf = item.mediaType === 'pdf';
+        const previewBlock = isPdf
+          ? `<div class="w-full h-full flex flex-col items-center justify-center bg-paperCard text-crimson p-4 text-center">
+               <i data-lucide="file-check-2" class="w-12 h-12 mb-2"></i>
+               <span class="font-mono text-xs font-bold uppercase tracking-wider text-ink">Dokumen PDF Scan</span>
+               <span class="font-mono text-[11px] text-archive mt-0.5 truncate max-w-full">${escapeHTML(item.fileName || 'Sertifikat.pdf')}</span>
+             </div>`
+          : `<img src="${item.mediaUrl}" alt="${escapeHTML(item.title)}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />`;
+
+        const ownerControls = isOwnerLoggedIn ? `
+          <div class="flex items-center gap-1.5 mt-3 pt-2.5 border-t border-dashed border-borderMuted">
+            <button onclick="openGalleryModal('${item.id}')" class="flex-1 py-1 px-2 bg-paperCard hover:bg-ink hover:text-paper text-ink border border-borderMuted text-[11px] font-bold transition flex items-center justify-center gap-1">
+              <i data-lucide="edit-2" class="w-3 h-3"></i> Edit
+            </button>
+            <button onclick="deleteGalleryItem('${item.id}')" class="py-1 px-2 bg-red-50 hover:bg-crimson hover:text-white text-crimson border border-crimson/40 text-[11px] font-bold transition flex items-center justify-center gap-1">
+              <i data-lucide="trash-2" class="w-3 h-3"></i> Hapus
+            </button>
+          </div>
+        ` : '';
+
+        return `
+          <article class="newspaper-card overflow-hidden flex flex-col justify-between group fade-in-up">
+            <div>
+              <div onclick="openLightbox('${item.id}')" class="aspect-[16/11] w-full overflow-hidden bg-paperCard border-b border-borderMuted cursor-pointer relative">
+                ${previewBlock}
+                <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/25 transition-colors flex items-center justify-center">
+                  <span class="opacity-0 group-hover:opacity-100 transition-opacity px-3 py-1.5 bg-paper text-ink text-[11px] font-bold border border-ink flex items-center gap-1">
+                    <i data-lucide="zoom-in" class="w-3.5 h-3.5"></i> Lihat Detail
+                  </span>
+                </div>
+              </div>
+
+              <div class="p-4">
+                <span class="font-mono text-[10px] font-bold uppercase tracking-widest ${item.category === 'Sertifikat' ? 'text-crimson' : 'text-archive'} block mb-1">
+                  ${escapeHTML(item.category)}
+                </span>
+                <h3 onclick="openLightbox('${item.id}')" class="font-masthead font-bold text-base text-ink leading-snug cursor-pointer hover:text-crimson transition-colors mb-1.5">
+                  ${escapeHTML(item.title)}
+                </h3>
+                <p class="text-xs text-archive line-clamp-2 leading-relaxed">
+                  ${escapeHTML(item.description)}
+                </p>
+              </div>
+            </div>
+
+            <div class="px-4 pb-4">
+              <button onclick="openLightbox('${item.id}')" class="w-full py-1.5 px-3 bg-paperCard hover:bg-ink hover:text-paper text-ink border border-borderMuted text-xs font-semibold transition flex items-center justify-center gap-1.5">
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i> Pratinjau Arsip
+              </button>
+              ${ownerControls}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function openGalleryModal(itemId = null) {
+      tempUploadedGalleryFile = null;
+      document.getElementById('gallery-file-input').value = '';
+
+      if (itemId) {
+        const item = appState.gallery.find(g => g.id === itemId);
+        if (!item) return;
+        document.getElementById('modal-gallery-title').textContent = 'Edit Item Sertifikat / Galeri';
+        document.getElementById('gallery-edit-id').value = item.id;
+        document.getElementById('gallery-title-input').value = item.title;
+        document.getElementById('gallery-category-input').value = item.category;
+        document.getElementById('gallery-desc-input').value = item.description;
+        document.getElementById('current-gallery-file-info').innerHTML = `Lampiran aktif: <strong class="text-ink">${escapeHTML(item.fileName || 'Arsip Gambar')}</strong>. Pilih file baru jika ingin menggantinya.`;
+      } else {
+        document.getElementById('modal-gallery-title').textContent = 'Tambah Item Sertifikat / Galeri';
+        document.getElementById('gallery-edit-id').value = '';
+        document.getElementById('gallery-title-input').value = '';
+        document.getElementById('gallery-category-input').value = 'Sertifikat';
+        document.getElementById('gallery-desc-input').value = '';
+        document.getElementById('current-gallery-file-info').textContent = 'Pilih gambar (JPG/PNG) atau file PDF scan. Jika kosong, kartu ilustrasi otomatis akan dibuat.';
+      }
+      openModal('modal-gallery');
+    }
+
+    function handleGalleryFileSelect(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        tempUploadedGalleryFile = {
+          mediaUrl: e.target.result,
+          mediaType: isPdf ? 'pdf' : 'image',
+          fileName: file.name
+        };
+        document.getElementById('current-gallery-file-info').innerHTML = `File baru siap disimpan: <strong class="text-crimson">${escapeHTML(file.name)}</strong>`;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveGalleryForm(event) {
+      event.preventDefault();
+      const editId = document.getElementById('gallery-edit-id').value;
+      const title = document.getElementById('gallery-title-input').value.trim();
+      const category = document.getElementById('gallery-category-input').value;
+      const description = document.getElementById('gallery-desc-input').value.trim();
+
+      if (editId) {
+        const idx = appState.gallery.findIndex(g => g.id === editId);
+        if (idx !== -1) {
+          appState.gallery[idx].title = title;
+          appState.gallery[idx].category = category;
+          appState.gallery[idx].description = description;
+          if (tempUploadedGalleryFile) {
+            appState.gallery[idx].mediaUrl = tempUploadedGalleryFile.mediaUrl;
+            appState.gallery[idx].mediaType = tempUploadedGalleryFile.mediaType;
+            appState.gallery[idx].fileName = tempUploadedGalleryFile.fileName;
+          }
+        }
+      } else {
+        const badgeLabel = category === 'Sertifikat' ? 'SERTIFIKAT RESMI' : 'GALERI KEGIATAN';
+        const newItem = {
+          id: 'gal-' + Date.now(),
+          title,
+          category,
+          description,
+          mediaUrl: tempUploadedGalleryFile
+            ? tempUploadedGalleryFile.mediaUrl
+            : createEditorialIllustrationSVG(title.toUpperCase().slice(0, 38), description.slice(0, 52), '#8B1E1E', badgeLabel),
+          mediaType: tempUploadedGalleryFile ? tempUploadedGalleryFile.mediaType : 'image',
+          fileName: tempUploadedGalleryFile ? tempUploadedGalleryFile.fileName : `${title.replace(/[^a-zA-Z0-9]/g, '_').slice(0, 30)}.png`
+        };
+        appState.gallery.unshift(newItem);
+      }
+
+      saveState(true);
+      renderGallery();
+      closeModal('modal-gallery');
+    }
+
+    function deleteGalleryItem(itemId) {
+      appState.gallery = appState.gallery.filter(g => g.id !== itemId);
+      saveState(true);
+      renderGallery();
+    }
+
+    function openLightbox(itemId) {
+      const item = appState.gallery.find(g => g.id === itemId);
+      if (!item) return;
+
+      document.getElementById('lightbox-category').textContent = item.category;
+      document.getElementById('lightbox-title').textContent = item.title;
+      document.getElementById('lightbox-desc').textContent = item.description;
+
+      const mediaContainer = document.getElementById('lightbox-media-container');
+      if (item.mediaType === 'pdf') {
+        mediaContainer.innerHTML = `
+          <iframe src="${item.mediaUrl}" class="w-full h-[55vh] border-0" title="${escapeHTML(item.title)}"></iframe>
+        `;
+      } else {
+        mediaContainer.innerHTML = `
+          <img src="${item.mediaUrl}" alt="${escapeHTML(item.title)}" class="max-h-[60vh] w-auto object-contain" />
+        `;
+      }
+
+      const dlBtn = document.getElementById('lightbox-download-btn');
+      dlBtn.onclick = () => {
+        const a = document.createElement('a');
+        a.href = item.mediaUrl;
+        a.download = item.fileName || 'Arsip_Fandano';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        showToast(`Mengunduh "${item.fileName || 'Arsip'}"...`, 'success');
+      };
+
+      openModal('modal-lightbox');
+    }
+
+    // =========================================================================
+    // MODAL & UTILITY HELPERS
+    // =========================================================================
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+        lucide.createIcons();
+      }
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    }
+
+    function escapeHTML(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function escapeXML(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+    }
+
+    window.addEventListener('click', function (e) {
+      const modalIds = [
+        'modal-login',
+        'modal-profile',
+        'modal-project',
+        'modal-project-detail',
+        'modal-experience',
+        'modal-gallery',
+        'modal-lightbox'
+      ];
+      modalIds.forEach(id => {
+        const modal = document.getElementById(id);
+        if (e.target === modal) {
+          closeModal(id);
+        }
+      });
+    });
+
+    function refreshAllUI() {
+      renderOwnerToolbar();
+      renderProfile();
+      renderProjects();
+      renderExperiences();
+      renderGallery();
+      lucide.createIcons();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderDynamicDate();
+      loadState();
+      refreshAllUI();
+    });
+  </script>
+</body>
+</html>
